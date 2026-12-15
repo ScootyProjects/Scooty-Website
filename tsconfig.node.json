@@ -4,6 +4,8 @@
     "lib": ["ES2023"],
     "module": "ESNext",
     "skipLibCheck": true,
+    /* Only type packages this project installs and names: none leak in from folders above it. */
+    "types": [],
 
     /* Bundler mode */
     "moduleResolution": "bundler",

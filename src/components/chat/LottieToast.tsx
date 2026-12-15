@@ -25,7 +25,7 @@ export const LottieToast: React.FC<ToastProps> = ({
   position = 'top-right'
 }) => {
   const progressRef = useRef<HTMLDivElement>(null);
-  const timeoutRef = useRef<NodeJS.Timeout>();
+  const timeoutRef = useRef<ReturnType<typeof setTimeout>>();
 
   useEffect(() => {
     // Start progress bar animation
