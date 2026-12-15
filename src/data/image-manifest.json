@@ -1,0 +1,656 @@
+{
+  "/SCOOTY Horizontal Logo (8000 x 3125 px).jpg": {
+    "src": "/assets/optimized/scooty-horizontal-logo-(8000-x-3125-px)-2560.webp",
+    "srcSet": "/assets/optimized/scooty-horizontal-logo-(8000-x-3125-px)-240.webp 240w, /assets/optimized/scooty-horizontal-logo-(8000-x-3125-px)-480.webp 480w, /assets/optimized/scooty-horizontal-logo-(8000-x-3125-px)-960.webp 960w, /assets/optimized/scooty-horizontal-logo-(8000-x-3125-px)-1440.webp 1440w, /assets/optimized/scooty-horizontal-logo-(8000-x-3125-px)-1920.webp 1920w, /assets/optimized/scooty-horizontal-logo-(8000-x-3125-px)-2560.webp 2560w",
+    "width": 8000,
+    "height": 3125
+  },
+  "/Screenshot 2026-09-03 at 11.49.17\u202fAM.png": {
+    "src": "/assets/optimized/screenshot-2026-09-03-at-11.49.17\u202fam-1478.webp",
+    "srcSet": "/assets/optimized/screenshot-2026-09-03-at-11.49.17\u202fam-240.webp 240w, /assets/optimized/screenshot-2026-09-03-at-11.49.17\u202fam-480.webp 480w, /assets/optimized/screenshot-2026-09-03-at-11.49.17\u202fam-960.webp 960w, /assets/optimized/screenshot-2026-09-03-at-11.49.17\u202fam-1440.webp 1440w, /assets/optimized/screenshot-2026-09-03-at-11.49.17\u202fam-1478.webp 1478w",
+    "width": 1478,
+    "height": 786
+  },
+  "/assets/About/2024MarkhamOVINScootyDemo-031.jpg": {
+    "src": "/assets/optimized/assets-about-2024markhamovinscootydemo-031-2560.webp",
+    "srcSet": "/assets/optimized/assets-about-2024markhamovinscootydemo-031-240.webp 240w, /assets/optimized/assets-about-2024markhamovinscootydemo-031-480.webp 480w, /assets/optimized/assets-about-2024markhamovinscootydemo-031-960.webp 960w, /assets/optimized/assets-about-2024markhamovinscootydemo-031-1440.webp 1440w, /assets/optimized/assets-about-2024markhamovinscootydemo-031-1920.webp 1920w, /assets/optimized/assets-about-2024markhamovinscootydemo-031-2560.webp 2560w",
+    "width": 4096,
+    "height": 2730
+  },
+  "/assets/About/2024MarkhamOVINScootyDemo-053.jpg": {
+    "src": "/assets/optimized/assets-about-2024markhamovinscootydemo-053-2560.webp",
+    "srcSet": "/assets/optimized/assets-about-2024markhamovinscootydemo-053-240.webp 240w, /assets/optimized/assets-about-2024markhamovinscootydemo-053-480.webp 480w, /assets/optimized/assets-about-2024markhamovinscootydemo-053-960.webp 960w, /assets/optimized/assets-about-2024markhamovinscootydemo-053-1440.webp 1440w, /assets/optimized/assets-about-2024markhamovinscootydemo-053-1920.webp 1920w, /assets/optimized/assets-about-2024markhamovinscootydemo-053-2560.webp 2560w",
+    "width": 4096,
+    "height": 2730
+  },
+  "/assets/About/2024MarkhamOVINScootyDemo-059.jpg": {
+    "src": "/assets/optimized/assets-about-2024markhamovinscootydemo-059-2560.webp",
+    "srcSet": "/assets/optimized/assets-about-2024markhamovinscootydemo-059-240.webp 240w, /assets/optimized/assets-about-2024markhamovinscootydemo-059-480.webp 480w, /assets/optimized/assets-about-2024markhamovinscootydemo-059-960.webp 960w, /assets/optimized/assets-about-2024markhamovinscootydemo-059-1440.webp 1440w, /assets/optimized/assets-about-2024markhamovinscootydemo-059-1920.webp 1920w, /assets/optimized/assets-about-2024markhamovinscootydemo-059-2560.webp 2560w",
+    "width": 2730,
+    "height": 4096
+  },
+  "/assets/About/2024MarkhamOVINScootyDemo-066.jpg": {
+    "src": "/assets/optimized/assets-about-2024markhamovinscootydemo-066-2560.webp",
+    "srcSet": "/assets/optimized/assets-about-2024markhamovinscootydemo-066-240.webp 240w, /assets/optimized/assets-about-2024markhamovinscootydemo-066-480.webp 480w, /assets/optimized/assets-about-2024markhamovinscootydemo-066-960.webp 960w, /assets/optimized/assets-about-2024markhamovinscootydemo-066-1440.webp 1440w, /assets/optimized/assets-about-2024markhamovinscootydemo-066-1920.webp 1920w, /assets/optimized/assets-about-2024markhamovinscootydemo-066-2560.webp 2560w",
+    "width": 2730,
+    "height": 4096
+  },
+  "/assets/About/WhatsApp Image 2025-08-09 at 15.09.56 (2).jpeg": {
+    "src": "/assets/optimized/assets-about-whatsapp-image-2025-08-09-at-15.09.56-(2)-1536.webp",
+    "srcSet": "/assets/optimized/assets-about-whatsapp-image-2025-08-09-at-15.09.56-(2)-240.webp 240w, /assets/optimized/assets-about-whatsapp-image-2025-08-09-at-15.09.56-(2)-480.webp 480w, /assets/optimized/assets-about-whatsapp-image-2025-08-09-at-15.09.56-(2)-960.webp 960w, /assets/optimized/assets-about-whatsapp-image-2025-08-09-at-15.09.56-(2)-1440.webp 1440w, /assets/optimized/assets-about-whatsapp-image-2025-08-09-at-15.09.56-(2)-1536.webp 1536w",
+    "width": 1536,
+    "height": 2048
+  },
+  "/assets/About/canada-mask.png": {
+    "src": "/assets/optimized/assets-about-canada-mask-1080.webp",
+    "srcSet": "/assets/optimized/assets-about-canada-mask-240.webp 240w, /assets/optimized/assets-about-canada-mask-480.webp 480w, /assets/optimized/assets-about-canada-mask-960.webp 960w, /assets/optimized/assets-about-canada-mask-1080.webp 1080w",
+    "width": 1080,
+    "height": 1080
+  },
+  "/assets/About/maple-leafs.png": {
+    "src": "/assets/optimized/assets-about-maple-leafs-1080.webp",
+    "srcSet": "/assets/optimized/assets-about-maple-leafs-240.webp 240w, /assets/optimized/assets-about-maple-leafs-480.webp 480w, /assets/optimized/assets-about-maple-leafs-960.webp 960w, /assets/optimized/assets-about-maple-leafs-1080.webp 1080w",
+    "width": 1080,
+    "height": 100
+  },
+  "/assets/Cities/Barrie/barrie-hero.png": {
+    "src": "/assets/optimized/assets-cities-barrie-barrie-hero-2560.webp",
+    "srcSet": "/assets/optimized/assets-cities-barrie-barrie-hero-240.webp 240w, /assets/optimized/assets-cities-barrie-barrie-hero-480.webp 480w, /assets/optimized/assets-cities-barrie-barrie-hero-960.webp 960w, /assets/optimized/assets-cities-barrie-barrie-hero-1254.webp 1254w, /assets/optimized/assets-cities-barrie-barrie-hero-2560.webp 2560w",
+    "width": 1254,
+    "height": 1254
+  },
+  "/assets/Cities/Barrie/barrie-mayor.png": {
+    "src": "/assets/optimized/assets-cities-barrie-barrie-mayor-1122.webp",
+    "srcSet": "/assets/optimized/assets-cities-barrie-barrie-mayor-240.webp 240w, /assets/optimized/assets-cities-barrie-barrie-mayor-480.webp 480w, /assets/optimized/assets-cities-barrie-barrie-mayor-960.webp 960w, /assets/optimized/assets-cities-barrie-barrie-mayor-1122.webp 1122w",
+    "width": 1122,
+    "height": 1402
+  },
+  "/assets/Cities/Barrie/barrie-scooty-waterfront.png": {
+    "src": "/assets/optimized/assets-cities-barrie-barrie-scooty-waterfront-1000.webp",
+    "srcSet": "/assets/optimized/assets-cities-barrie-barrie-scooty-waterfront-240.webp 240w, /assets/optimized/assets-cities-barrie-barrie-scooty-waterfront-480.webp 480w, /assets/optimized/assets-cities-barrie-barrie-scooty-waterfront-960.webp 960w, /assets/optimized/assets-cities-barrie-barrie-scooty-waterfront-1000.webp 1000w",
+    "width": 1000,
+    "height": 667
+  },
+  "/assets/Cities/Brampton/brampton-bbq.png": {
+    "src": "/assets/optimized/assets-cities-brampton-brampton-bbq-1448.webp",
+    "srcSet": "/assets/optimized/assets-cities-brampton-brampton-bbq-240.webp 240w, /assets/optimized/assets-cities-brampton-brampton-bbq-480.webp 480w, /assets/optimized/assets-cities-brampton-brampton-bbq-960.webp 960w, /assets/optimized/assets-cities-brampton-brampton-bbq-1440.webp 1440w, /assets/optimized/assets-cities-brampton-brampton-bbq-1448.webp 1448w",
+    "width": 1448,
+    "height": 1086
+  },
+  "/assets/Cities/Brampton/brampton-cityhall.JPG": {
+    "src": "/assets/optimized/assets-cities-brampton-brampton-cityhall-2560.webp",
+    "srcSet": "/assets/optimized/assets-cities-brampton-brampton-cityhall-240.webp 240w, /assets/optimized/assets-cities-brampton-brampton-cityhall-480.webp 480w, /assets/optimized/assets-cities-brampton-brampton-cityhall-960.webp 960w, /assets/optimized/assets-cities-brampton-brampton-cityhall-1440.webp 1440w, /assets/optimized/assets-cities-brampton-brampton-cityhall-1920.webp 1920w, /assets/optimized/assets-cities-brampton-brampton-cityhall-2560.webp 2560w",
+    "width": 3456,
+    "height": 2304
+  },
+  "/assets/Cities/Brampton/brampton-hero.png": {
+    "src": "/assets/optimized/assets-cities-brampton-brampton-hero-2560.webp",
+    "srcSet": "/assets/optimized/assets-cities-brampton-brampton-hero-240.webp 240w, /assets/optimized/assets-cities-brampton-brampton-hero-480.webp 480w, /assets/optimized/assets-cities-brampton-brampton-hero-960.webp 960w, /assets/optimized/assets-cities-brampton-brampton-hero-1440.webp 1440w, /assets/optimized/assets-cities-brampton-brampton-hero-1672.webp 1672w, /assets/optimized/assets-cities-brampton-brampton-hero-2560.webp 2560w",
+    "width": 1672,
+    "height": 941
+  },
+  "/assets/Cities/Brampton/brampton-mascot.png": {
+    "src": "/assets/optimized/assets-cities-brampton-brampton-mascot-1448.webp",
+    "srcSet": "/assets/optimized/assets-cities-brampton-brampton-mascot-240.webp 240w, /assets/optimized/assets-cities-brampton-brampton-mascot-480.webp 480w, /assets/optimized/assets-cities-brampton-brampton-mascot-960.webp 960w, /assets/optimized/assets-cities-brampton-brampton-mascot-1440.webp 1440w, /assets/optimized/assets-cities-brampton-brampton-mascot-1448.webp 1448w",
+    "width": 1448,
+    "height": 1086
+  },
+  "/assets/Cities/Burlington/burlington-hero.png": {
+    "src": "/assets/optimized/assets-cities-burlington-burlington-hero-2560.webp",
+    "srcSet": "/assets/optimized/assets-cities-burlington-burlington-hero-240.webp 240w, /assets/optimized/assets-cities-burlington-burlington-hero-480.webp 480w, /assets/optimized/assets-cities-burlington-burlington-hero-960.webp 960w, /assets/optimized/assets-cities-burlington-burlington-hero-1440.webp 1440w, /assets/optimized/assets-cities-burlington-burlington-hero-1537.webp 1537w, /assets/optimized/assets-cities-burlington-burlington-hero-2560.webp 2560w",
+    "width": 1537,
+    "height": 1023
+  },
+  "/assets/Cities/Burlington/burlington-rider.png": {
+    "src": "/assets/optimized/assets-cities-burlington-burlington-rider-2560.webp",
+    "srcSet": "/assets/optimized/assets-cities-burlington-burlington-rider-240.webp 240w, /assets/optimized/assets-cities-burlington-burlington-rider-480.webp 480w, /assets/optimized/assets-cities-burlington-burlington-rider-960.webp 960w, /assets/optimized/assets-cities-burlington-burlington-rider-1440.webp 1440w, /assets/optimized/assets-cities-burlington-burlington-rider-1536.webp 1536w, /assets/optimized/assets-cities-burlington-burlington-rider-2560.webp 2560w",
+    "width": 1536,
+    "height": 1024
+  },
+  "/assets/Cities/Burlington/burlington-scooters.png": {
+    "src": "/assets/optimized/assets-cities-burlington-burlington-scooters-1254.webp",
+    "srcSet": "/assets/optimized/assets-cities-burlington-burlington-scooters-240.webp 240w, /assets/optimized/assets-cities-burlington-burlington-scooters-480.webp 480w, /assets/optimized/assets-cities-burlington-burlington-scooters-960.webp 960w, /assets/optimized/assets-cities-burlington-burlington-scooters-1254.webp 1254w",
+    "width": 1254,
+    "height": 1254
+  },
+  "/assets/Cities/Markham/2024MarkhamOVINScootyDemo-062.jpg": {
+    "src": "/assets/optimized/assets-cities-markham-2024markhamovinscootydemo-062-2560.webp",
+    "srcSet": "/assets/optimized/assets-cities-markham-2024markhamovinscootydemo-062-240.webp 240w, /assets/optimized/assets-cities-markham-2024markhamovinscootydemo-062-480.webp 480w, /assets/optimized/assets-cities-markham-2024markhamovinscootydemo-062-960.webp 960w, /assets/optimized/assets-cities-markham-2024markhamovinscootydemo-062-1440.webp 1440w, /assets/optimized/assets-cities-markham-2024markhamovinscootydemo-062-1920.webp 1920w, /assets/optimized/assets-cities-markham-2024markhamovinscootydemo-062-2560.webp 2560w",
+    "width": 4096,
+    "height": 2730
+  },
+  "/assets/Cities/Markham/2024MarkhamOVINScootyDemo-065.jpg": {
+    "src": "/assets/optimized/assets-cities-markham-2024markhamovinscootydemo-065-2560.webp",
+    "srcSet": "/assets/optimized/assets-cities-markham-2024markhamovinscootydemo-065-240.webp 240w, /assets/optimized/assets-cities-markham-2024markhamovinscootydemo-065-480.webp 480w, /assets/optimized/assets-cities-markham-2024markhamovinscootydemo-065-960.webp 960w, /assets/optimized/assets-cities-markham-2024markhamovinscootydemo-065-1440.webp 1440w, /assets/optimized/assets-cities-markham-2024markhamovinscootydemo-065-1920.webp 1920w, /assets/optimized/assets-cities-markham-2024markhamovinscootydemo-065-2560.webp 2560w",
+    "width": 4096,
+    "height": 2730
+  },
+  "/assets/Cities/Markham/markham-helmet.jpg": {
+    "src": "/assets/optimized/assets-cities-markham-markham-helmet-2560.webp",
+    "srcSet": "/assets/optimized/assets-cities-markham-markham-helmet-240.webp 240w, /assets/optimized/assets-cities-markham-markham-helmet-480.webp 480w, /assets/optimized/assets-cities-markham-markham-helmet-960.webp 960w, /assets/optimized/assets-cities-markham-markham-helmet-1440.webp 1440w, /assets/optimized/assets-cities-markham-markham-helmet-1920.webp 1920w, /assets/optimized/assets-cities-markham-markham-helmet-2560.webp 2560w",
+    "width": 4096,
+    "height": 2730
+  },
+  "/assets/Cities/Markham/markham-hero.png": {
+    "src": "/assets/optimized/assets-cities-markham-markham-hero-2560.webp",
+    "srcSet": "/assets/optimized/assets-cities-markham-markham-hero-240.webp 240w, /assets/optimized/assets-cities-markham-markham-hero-480.webp 480w, /assets/optimized/assets-cities-markham-markham-hero-960.webp 960w, /assets/optimized/assets-cities-markham-markham-hero-1440.webp 1440w, /assets/optimized/assets-cities-markham-markham-hero-1672.webp 1672w, /assets/optimized/assets-cities-markham-markham-hero-2560.webp 2560w",
+    "width": 1672,
+    "height": 941
+  },
+  "/assets/Cities/Markham/markham-mayor.jpg": {
+    "src": "/assets/optimized/assets-cities-markham-markham-mayor-2560.webp",
+    "srcSet": "/assets/optimized/assets-cities-markham-markham-mayor-240.webp 240w, /assets/optimized/assets-cities-markham-markham-mayor-480.webp 480w, /assets/optimized/assets-cities-markham-markham-mayor-960.webp 960w, /assets/optimized/assets-cities-markham-markham-mayor-1440.webp 1440w, /assets/optimized/assets-cities-markham-markham-mayor-1920.webp 1920w, /assets/optimized/assets-cities-markham-markham-mayor-2560.webp 2560w",
+    "width": 4096,
+    "height": 2730
+  },
+  "/assets/Cities/Markham/markham-mayorspeech.png": {
+    "src": "/assets/optimized/assets-cities-markham-markham-mayorspeech-1537.webp",
+    "srcSet": "/assets/optimized/assets-cities-markham-markham-mayorspeech-240.webp 240w, /assets/optimized/assets-cities-markham-markham-mayorspeech-480.webp 480w, /assets/optimized/assets-cities-markham-markham-mayorspeech-960.webp 960w, /assets/optimized/assets-cities-markham-markham-mayorspeech-1440.webp 1440w, /assets/optimized/assets-cities-markham-markham-mayorspeech-1537.webp 1537w",
+    "width": 1537,
+    "height": 1023
+  },
+  "/assets/Cities/dr-lachemi.jpeg": {
+    "src": "/assets/optimized/assets-cities-dr-lachemi-452.webp",
+    "srcSet": "/assets/optimized/assets-cities-dr-lachemi-240.webp 240w, /assets/optimized/assets-cities-dr-lachemi-452.webp 452w",
+    "width": 452,
+    "height": 678
+  },
+  "/assets/Cities/ovin-logo.webp": {
+    "src": "/assets/optimized/assets-cities-ovin-logo-400.webp",
+    "srcSet": "/assets/optimized/assets-cities-ovin-logo-240.webp 240w, /assets/optimized/assets-cities-ovin-logo-400.webp 400w",
+    "width": 400,
+    "height": 200
+  },
+  "/assets/Horizontal Logo.png": {
+    "src": "/assets/optimized/assets-horizontal-logo-2560.webp",
+    "srcSet": "/assets/optimized/assets-horizontal-logo-240.webp 240w, /assets/optimized/assets-horizontal-logo-480.webp 480w, /assets/optimized/assets-horizontal-logo-960.webp 960w, /assets/optimized/assets-horizontal-logo-1440.webp 1440w, /assets/optimized/assets-horizontal-logo-1920.webp 1920w, /assets/optimized/assets-horizontal-logo-2560.webp 2560w",
+    "width": 6250,
+    "height": 4829
+  },
+  "/assets/Partners/DSC02478.JPG": {
+    "src": "/assets/optimized/assets-partners-dsc02478-2560.webp",
+    "srcSet": "/assets/optimized/assets-partners-dsc02478-240.webp 240w, /assets/optimized/assets-partners-dsc02478-480.webp 480w, /assets/optimized/assets-partners-dsc02478-960.webp 960w, /assets/optimized/assets-partners-dsc02478-1440.webp 1440w, /assets/optimized/assets-partners-dsc02478-1920.webp 1920w, /assets/optimized/assets-partners-dsc02478-2560.webp 2560w",
+    "width": 4128,
+    "height": 6192
+  },
+  "/assets/Partners/Logos/dmz.png": {
+    "src": "/assets/optimized/assets-partners-logos-dmz-1369.webp",
+    "srcSet": "/assets/optimized/assets-partners-logos-dmz-240.webp 240w, /assets/optimized/assets-partners-logos-dmz-480.webp 480w, /assets/optimized/assets-partners-logos-dmz-960.webp 960w, /assets/optimized/assets-partners-logos-dmz-1369.webp 1369w",
+    "width": 1369,
+    "height": 656
+  },
+  "/assets/Partners/Logos/ontario-tech.png": {
+    "src": "/assets/optimized/assets-partners-logos-ontario-tech-682.webp",
+    "srcSet": "/assets/optimized/assets-partners-logos-ontario-tech-240.webp 240w, /assets/optimized/assets-partners-logos-ontario-tech-480.webp 480w, /assets/optimized/assets-partners-logos-ontario-tech-682.webp 682w",
+    "width": 682,
+    "height": 151
+  },
+  "/assets/Partners/Logos/scale-ai.png": {
+    "src": "/assets/optimized/assets-partners-logos-scale-ai-497.webp",
+    "srcSet": "/assets/optimized/assets-partners-logos-scale-ai-240.webp 240w, /assets/optimized/assets-partners-logos-scale-ai-480.webp 480w, /assets/optimized/assets-partners-logos-scale-ai-497.webp 497w",
+    "width": 497,
+    "height": 201
+  },
+  "/assets/Partners/Marquee/barrie-logo.jpg": {
+    "src": "/assets/optimized/assets-partners-marquee-barrie-logo-371.webp",
+    "srcSet": "/assets/optimized/assets-partners-marquee-barrie-logo-240.webp 240w, /assets/optimized/assets-partners-marquee-barrie-logo-371.webp 371w",
+    "width": 371,
+    "height": 139
+  },
+  "/assets/Partners/Marquee/brampton.webp": {
+    "src": "/assets/optimized/assets-partners-marquee-brampton-240.webp",
+    "srcSet": "/assets/optimized/assets-partners-marquee-brampton-240.webp 240w",
+    "width": 240,
+    "height": 333
+  },
+  "/assets/Partners/Marquee/burlington-logo.png": {
+    "src": "/assets/optimized/assets-partners-marquee-burlington-logo-654.webp",
+    "srcSet": "/assets/optimized/assets-partners-marquee-burlington-logo-240.webp 240w, /assets/optimized/assets-partners-marquee-burlington-logo-480.webp 480w, /assets/optimized/assets-partners-marquee-burlington-logo-654.webp 654w",
+    "width": 654,
+    "height": 170
+  },
+  "/assets/Partners/Marquee/markham-logo.jpg": {
+    "src": "/assets/optimized/assets-partners-marquee-markham-logo-900.webp",
+    "srcSet": "/assets/optimized/assets-partners-marquee-markham-logo-240.webp 240w, /assets/optimized/assets-partners-marquee-markham-logo-480.webp 480w, /assets/optimized/assets-partners-marquee-markham-logo-900.webp 900w",
+    "width": 900,
+    "height": 900
+  },
+  "/assets/Partners/Marquee/metrolinx-logo.jpg": {
+    "src": "/assets/optimized/assets-partners-marquee-metrolinx-logo-1200.webp",
+    "srcSet": "/assets/optimized/assets-partners-marquee-metrolinx-logo-240.webp 240w, /assets/optimized/assets-partners-marquee-metrolinx-logo-480.webp 480w, /assets/optimized/assets-partners-marquee-metrolinx-logo-960.webp 960w, /assets/optimized/assets-partners-marquee-metrolinx-logo-1200.webp 1200w",
+    "width": 1200,
+    "height": 213
+  },
+  "/assets/Partners/Marquee/otu-logo.webp": {
+    "src": "/assets/optimized/assets-partners-marquee-otu-logo-1920.webp",
+    "srcSet": "/assets/optimized/assets-partners-marquee-otu-logo-240.webp 240w, /assets/optimized/assets-partners-marquee-otu-logo-480.webp 480w, /assets/optimized/assets-partners-marquee-otu-logo-960.webp 960w, /assets/optimized/assets-partners-marquee-otu-logo-1440.webp 1440w, /assets/optimized/assets-partners-marquee-otu-logo-1920.webp 1920w",
+    "width": 1920,
+    "height": 1080
+  },
+  "/assets/Partners/Marquee/tmu-logo.jpg": {
+    "src": "/assets/optimized/assets-partners-marquee-tmu-logo-600.webp",
+    "srcSet": "/assets/optimized/assets-partners-marquee-tmu-logo-240.webp 240w, /assets/optimized/assets-partners-marquee-tmu-logo-480.webp 480w, /assets/optimized/assets-partners-marquee-tmu-logo-600.webp 600w",
+    "width": 600,
+    "height": 450
+  },
+  "/assets/Partners/WhatsApp Image 2025-08-09 at 15.09.56 (1).jpeg": {
+    "src": "/assets/optimized/assets-partners-whatsapp-image-2025-08-09-at-15.09.56-(1)-2048.webp",
+    "srcSet": "/assets/optimized/assets-partners-whatsapp-image-2025-08-09-at-15.09.56-(1)-240.webp 240w, /assets/optimized/assets-partners-whatsapp-image-2025-08-09-at-15.09.56-(1)-480.webp 480w, /assets/optimized/assets-partners-whatsapp-image-2025-08-09-at-15.09.56-(1)-960.webp 960w, /assets/optimized/assets-partners-whatsapp-image-2025-08-09-at-15.09.56-(1)-1440.webp 1440w, /assets/optimized/assets-partners-whatsapp-image-2025-08-09-at-15.09.56-(1)-1920.webp 1920w, /assets/optimized/assets-partners-whatsapp-image-2025-08-09-at-15.09.56-(1)-2048.webp 2048w",
+    "width": 2048,
+    "height": 1536
+  },
+  "/assets/Partners/brampton-partnership.JPG": {
+    "src": "/assets/optimized/assets-partners-brampton-partnership-2560.webp",
+    "srcSet": "/assets/optimized/assets-partners-brampton-partnership-240.webp 240w, /assets/optimized/assets-partners-brampton-partnership-480.webp 480w, /assets/optimized/assets-partners-brampton-partnership-960.webp 960w, /assets/optimized/assets-partners-brampton-partnership-1440.webp 1440w, /assets/optimized/assets-partners-brampton-partnership-1920.webp 1920w, /assets/optimized/assets-partners-brampton-partnership-2560.webp 2560w",
+    "width": 3456,
+    "height": 2304
+  },
+  "/assets/Partners/cities-barrie.png": {
+    "src": "/assets/optimized/assets-partners-cities-barrie-1260.webp",
+    "srcSet": "/assets/optimized/assets-partners-cities-barrie-240.webp 240w, /assets/optimized/assets-partners-cities-barrie-480.webp 480w, /assets/optimized/assets-partners-cities-barrie-960.webp 960w, /assets/optimized/assets-partners-cities-barrie-1260.webp 1260w",
+    "width": 1260,
+    "height": 920
+  },
+  "/assets/Partners/cities-brampton.png": {
+    "src": "/assets/optimized/assets-partners-cities-brampton-1260.webp",
+    "srcSet": "/assets/optimized/assets-partners-cities-brampton-240.webp 240w, /assets/optimized/assets-partners-cities-brampton-480.webp 480w, /assets/optimized/assets-partners-cities-brampton-960.webp 960w, /assets/optimized/assets-partners-cities-brampton-1260.webp 1260w",
+    "width": 1260,
+    "height": 920
+  },
+  "/assets/Partners/cities-burlington.png": {
+    "src": "/assets/optimized/assets-partners-cities-burlington-1260.webp",
+    "srcSet": "/assets/optimized/assets-partners-cities-burlington-240.webp 240w, /assets/optimized/assets-partners-cities-burlington-480.webp 480w, /assets/optimized/assets-partners-cities-burlington-960.webp 960w, /assets/optimized/assets-partners-cities-burlington-1260.webp 1260w",
+    "width": 1260,
+    "height": 920
+  },
+  "/assets/Partners/cities-markham-2.jpg": {
+    "src": "/assets/optimized/assets-partners-cities-markham-2-2560.webp",
+    "srcSet": "/assets/optimized/assets-partners-cities-markham-2-240.webp 240w, /assets/optimized/assets-partners-cities-markham-2-480.webp 480w, /assets/optimized/assets-partners-cities-markham-2-960.webp 960w, /assets/optimized/assets-partners-cities-markham-2-1440.webp 1440w, /assets/optimized/assets-partners-cities-markham-2-1920.webp 1920w, /assets/optimized/assets-partners-cities-markham-2-2560.webp 2560w",
+    "width": 4096,
+    "height": 2729
+  },
+  "/assets/Partners/cities-markham.jpg": {
+    "src": "/assets/optimized/assets-partners-cities-markham-2560.webp",
+    "srcSet": "/assets/optimized/assets-partners-cities-markham-240.webp 240w, /assets/optimized/assets-partners-cities-markham-480.webp 480w, /assets/optimized/assets-partners-cities-markham-960.webp 960w, /assets/optimized/assets-partners-cities-markham-1440.webp 1440w, /assets/optimized/assets-partners-cities-markham-1920.webp 1920w, /assets/optimized/assets-partners-cities-markham-2560.webp 2560w",
+    "width": 4096,
+    "height": 2730
+  },
+  "/assets/Partners/partner-img.jpg": {
+    "src": "/assets/optimized/assets-partners-partner-img-2560.webp",
+    "srcSet": "/assets/optimized/assets-partners-partner-img-240.webp 240w, /assets/optimized/assets-partners-partner-img-480.webp 480w, /assets/optimized/assets-partners-partner-img-960.webp 960w, /assets/optimized/assets-partners-partner-img-1440.webp 1440w, /assets/optimized/assets-partners-partner-img-1920.webp 1920w, /assets/optimized/assets-partners-partner-img-2560.webp 2560w",
+    "width": 4096,
+    "height": 2731
+  },
+  "/assets/Partners/partners-carousel-business.jpg": {
+    "src": "/assets/optimized/assets-partners-partners-carousel-business-2560.webp",
+    "srcSet": "/assets/optimized/assets-partners-partners-carousel-business-240.webp 240w, /assets/optimized/assets-partners-partners-carousel-business-480.webp 480w, /assets/optimized/assets-partners-partners-carousel-business-960.webp 960w, /assets/optimized/assets-partners-partners-carousel-business-1440.webp 1440w, /assets/optimized/assets-partners-partners-carousel-business-1920.webp 1920w, /assets/optimized/assets-partners-partners-carousel-business-2560.webp 2560w",
+    "width": 2730,
+    "height": 4096
+  },
+  "/assets/Partners/partners-carousel-developer.png": {
+    "src": "/assets/optimized/assets-partners-partners-carousel-developer-2560.webp",
+    "srcSet": "/assets/optimized/assets-partners-partners-carousel-developer-240.webp 240w, /assets/optimized/assets-partners-partners-carousel-developer-480.webp 480w, /assets/optimized/assets-partners-partners-carousel-developer-960.webp 960w, /assets/optimized/assets-partners-partners-carousel-developer-1440.webp 1440w, /assets/optimized/assets-partners-partners-carousel-developer-1920.webp 1920w, /assets/optimized/assets-partners-partners-carousel-developer-2560.webp 2560w",
+    "width": 2744,
+    "height": 1568
+  },
+  "/assets/Partners/vic-fideli.jpeg": {
+    "src": "/assets/optimized/assets-partners-vic-fideli-1536.webp",
+    "srcSet": "/assets/optimized/assets-partners-vic-fideli-240.webp 240w, /assets/optimized/assets-partners-vic-fideli-480.webp 480w, /assets/optimized/assets-partners-vic-fideli-960.webp 960w, /assets/optimized/assets-partners-vic-fideli-1440.webp 1440w, /assets/optimized/assets-partners-vic-fideli-1536.webp 1536w",
+    "width": 1536,
+    "height": 2048
+  },
+  "/assets/Riders/2024MarkhamOVINScootyDemo-002.jpg": {
+    "src": "/assets/optimized/assets-riders-2024markhamovinscootydemo-002-2560.webp",
+    "srcSet": "/assets/optimized/assets-riders-2024markhamovinscootydemo-002-240.webp 240w, /assets/optimized/assets-riders-2024markhamovinscootydemo-002-480.webp 480w, /assets/optimized/assets-riders-2024markhamovinscootydemo-002-960.webp 960w, /assets/optimized/assets-riders-2024markhamovinscootydemo-002-1440.webp 1440w, /assets/optimized/assets-riders-2024markhamovinscootydemo-002-1920.webp 1920w, /assets/optimized/assets-riders-2024markhamovinscootydemo-002-2560.webp 2560w",
+    "width": 2730,
+    "height": 4096
+  },
+  "/assets/Riders/2024MarkhamOVINScootyDemo-046.jpg": {
+    "src": "/assets/optimized/assets-riders-2024markhamovinscootydemo-046-2560.webp",
+    "srcSet": "/assets/optimized/assets-riders-2024markhamovinscootydemo-046-240.webp 240w, /assets/optimized/assets-riders-2024markhamovinscootydemo-046-480.webp 480w, /assets/optimized/assets-riders-2024markhamovinscootydemo-046-960.webp 960w, /assets/optimized/assets-riders-2024markhamovinscootydemo-046-1440.webp 1440w, /assets/optimized/assets-riders-2024markhamovinscootydemo-046-1920.webp 1920w, /assets/optimized/assets-riders-2024markhamovinscootydemo-046-2560.webp 2560w",
+    "width": 4096,
+    "height": 2730
+  },
+  "/assets/Riders/2024MarkhamOVINScootyDemo-058.jpg": {
+    "src": "/assets/optimized/assets-riders-2024markhamovinscootydemo-058-2560.webp",
+    "srcSet": "/assets/optimized/assets-riders-2024markhamovinscootydemo-058-240.webp 240w, /assets/optimized/assets-riders-2024markhamovinscootydemo-058-480.webp 480w, /assets/optimized/assets-riders-2024markhamovinscootydemo-058-960.webp 960w, /assets/optimized/assets-riders-2024markhamovinscootydemo-058-1440.webp 1440w, /assets/optimized/assets-riders-2024markhamovinscootydemo-058-1920.webp 1920w, /assets/optimized/assets-riders-2024markhamovinscootydemo-058-2560.webp 2560w",
+    "width": 2730,
+    "height": 4096
+  },
+  "/assets/Riders/Carousel/riders-carousel-map.png": {
+    "src": "/assets/optimized/assets-riders-carousel-riders-carousel-map-1696.webp",
+    "srcSet": "/assets/optimized/assets-riders-carousel-riders-carousel-map-240.webp 240w, /assets/optimized/assets-riders-carousel-riders-carousel-map-480.webp 480w, /assets/optimized/assets-riders-carousel-riders-carousel-map-960.webp 960w, /assets/optimized/assets-riders-carousel-riders-carousel-map-1440.webp 1440w, /assets/optimized/assets-riders-carousel-riders-carousel-map-1696.webp 1696w",
+    "width": 1696,
+    "height": 2460
+  },
+  "/assets/Riders/Carousel/riders-carousel-parking.png": {
+    "src": "/assets/optimized/assets-riders-carousel-riders-carousel-parking-1260.webp",
+    "srcSet": "/assets/optimized/assets-riders-carousel-riders-carousel-parking-240.webp 240w, /assets/optimized/assets-riders-carousel-riders-carousel-parking-480.webp 480w, /assets/optimized/assets-riders-carousel-riders-carousel-parking-960.webp 960w, /assets/optimized/assets-riders-carousel-riders-carousel-parking-1260.webp 1260w",
+    "width": 1260,
+    "height": 920
+  },
+  "/assets/Riders/Carousel/riders-carousel-ride.png": {
+    "src": "/assets/optimized/assets-riders-carousel-riders-carousel-ride-1260.webp",
+    "srcSet": "/assets/optimized/assets-riders-carousel-riders-carousel-ride-240.webp 240w, /assets/optimized/assets-riders-carousel-riders-carousel-ride-480.webp 480w, /assets/optimized/assets-riders-carousel-riders-carousel-ride-960.webp 960w, /assets/optimized/assets-riders-carousel-riders-carousel-ride-1260.webp 1260w",
+    "width": 1260,
+    "height": 920
+  },
+  "/assets/Riders/Carousel/riders-carousel-safety.png": {
+    "src": "/assets/optimized/assets-riders-carousel-riders-carousel-safety-1260.webp",
+    "srcSet": "/assets/optimized/assets-riders-carousel-riders-carousel-safety-240.webp 240w, /assets/optimized/assets-riders-carousel-riders-carousel-safety-480.webp 480w, /assets/optimized/assets-riders-carousel-riders-carousel-safety-960.webp 960w, /assets/optimized/assets-riders-carousel-riders-carousel-safety-1260.webp 1260w",
+    "width": 1260,
+    "height": 920
+  },
+  "/assets/Riders/Carousel/riders-carousel-vehicles.png": {
+    "src": "/assets/optimized/assets-riders-carousel-riders-carousel-vehicles-1260.webp",
+    "srcSet": "/assets/optimized/assets-riders-carousel-riders-carousel-vehicles-240.webp 240w, /assets/optimized/assets-riders-carousel-riders-carousel-vehicles-480.webp 480w, /assets/optimized/assets-riders-carousel-riders-carousel-vehicles-960.webp 960w, /assets/optimized/assets-riders-carousel-riders-carousel-vehicles-1260.webp 1260w",
+    "width": 1260,
+    "height": 920
+  },
+  "/assets/Riders/DSC02472.JPG": {
+    "src": "/assets/optimized/assets-riders-dsc02472-2560.webp",
+    "srcSet": "/assets/optimized/assets-riders-dsc02472-240.webp 240w, /assets/optimized/assets-riders-dsc02472-480.webp 480w, /assets/optimized/assets-riders-dsc02472-960.webp 960w, /assets/optimized/assets-riders-dsc02472-1440.webp 1440w, /assets/optimized/assets-riders-dsc02472-1920.webp 1920w, /assets/optimized/assets-riders-dsc02472-2560.webp 2560w",
+    "width": 6192,
+    "height": 4128
+  },
+  "/assets/Riders/riders-page-hero.png": {
+    "src": "/assets/optimized/assets-riders-riders-page-hero-2560.webp",
+    "srcSet": "/assets/optimized/assets-riders-riders-page-hero-240.webp 240w, /assets/optimized/assets-riders-riders-page-hero-480.webp 480w, /assets/optimized/assets-riders-riders-page-hero-960.webp 960w, /assets/optimized/assets-riders-riders-page-hero-1440.webp 1440w, /assets/optimized/assets-riders-riders-page-hero-1920.webp 1920w, /assets/optimized/assets-riders-riders-page-hero-2560.webp 2560w",
+    "width": 1920,
+    "height": 1080
+  },
+  "/assets/Vertical Logo.png": {
+    "src": "/assets/optimized/assets-vertical-logo-2560.webp",
+    "srcSet": "/assets/optimized/assets-vertical-logo-240.webp 240w, /assets/optimized/assets-vertical-logo-480.webp 480w, /assets/optimized/assets-vertical-logo-960.webp 960w, /assets/optimized/assets-vertical-logo-1440.webp 1440w, /assets/optimized/assets-vertical-logo-1920.webp 1920w, /assets/optimized/assets-vertical-logo-2560.webp 2560w",
+    "width": 6250,
+    "height": 4829
+  },
+  "/assets/White-Horizontal Logo.png": {
+    "src": "/assets/optimized/assets-white-horizontal-logo-2560.webp",
+    "srcSet": "/assets/optimized/assets-white-horizontal-logo-240.webp 240w, /assets/optimized/assets-white-horizontal-logo-480.webp 480w, /assets/optimized/assets-white-horizontal-logo-960.webp 960w, /assets/optimized/assets-white-horizontal-logo-1440.webp 1440w, /assets/optimized/assets-white-horizontal-logo-1920.webp 1920w, /assets/optimized/assets-white-horizontal-logo-2560.webp 2560w",
+    "width": 6250,
+    "height": 4829
+  },
+  "/assets/background-inspiration.png": {
+    "src": "/assets/optimized/assets-background-inspiration-2240.webp",
+    "srcSet": "/assets/optimized/assets-background-inspiration-240.webp 240w, /assets/optimized/assets-background-inspiration-480.webp 480w, /assets/optimized/assets-background-inspiration-960.webp 960w, /assets/optimized/assets-background-inspiration-1440.webp 1440w, /assets/optimized/assets-background-inspiration-1920.webp 1920w, /assets/optimized/assets-background-inspiration-2240.webp 2240w",
+    "width": 2240,
+    "height": 1380
+  },
+  "/assets/illustrations/Proud Partners_ Ontario\u2019s Community Network.png": {
+    "src": "/assets/optimized/assets-illustrations-proud-partners_-ontario\u2019s-community-network-1536.webp",
+    "srcSet": "/assets/optimized/assets-illustrations-proud-partners_-ontario\u2019s-community-network-240.webp 240w, /assets/optimized/assets-illustrations-proud-partners_-ontario\u2019s-community-network-480.webp 480w, /assets/optimized/assets-illustrations-proud-partners_-ontario\u2019s-community-network-960.webp 960w, /assets/optimized/assets-illustrations-proud-partners_-ontario\u2019s-community-network-1440.webp 1440w, /assets/optimized/assets-illustrations-proud-partners_-ontario\u2019s-community-network-1536.webp 1536w",
+    "width": 1536,
+    "height": 1024
+  },
+  "/assets/mainPage/Arcs Slide.jpg": {
+    "src": "/assets/optimized/assets-mainpage-arcs-slide-960.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-arcs-slide-240.webp 240w, /assets/optimized/assets-mainpage-arcs-slide-480.webp 480w, /assets/optimized/assets-mainpage-arcs-slide-960.webp 960w",
+    "width": 960,
+    "height": 540
+  },
+  "/assets/mainPage/QuotesImages/2024MarkhamOVINScootyDemo-048.jpg": {
+    "src": "/assets/optimized/assets-mainpage-quotesimages-2024markhamovinscootydemo-048-2560.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-quotesimages-2024markhamovinscootydemo-048-240.webp 240w, /assets/optimized/assets-mainpage-quotesimages-2024markhamovinscootydemo-048-480.webp 480w, /assets/optimized/assets-mainpage-quotesimages-2024markhamovinscootydemo-048-960.webp 960w, /assets/optimized/assets-mainpage-quotesimages-2024markhamovinscootydemo-048-1440.webp 1440w, /assets/optimized/assets-mainpage-quotesimages-2024markhamovinscootydemo-048-1920.webp 1920w, /assets/optimized/assets-mainpage-quotesimages-2024markhamovinscootydemo-048-2560.webp 2560w",
+    "width": 4096,
+    "height": 2730
+  },
+  "/assets/mainPage/QuotesImages/City Hall Group Shot - Brampton Launch Photo (2).JPG": {
+    "src": "/assets/optimized/assets-mainpage-quotesimages-city-hall-group-shot---brampton-launch-photo-(2)-2560.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-quotesimages-city-hall-group-shot---brampton-launch-photo-(2)-240.webp 240w, /assets/optimized/assets-mainpage-quotesimages-city-hall-group-shot---brampton-launch-photo-(2)-480.webp 480w, /assets/optimized/assets-mainpage-quotesimages-city-hall-group-shot---brampton-launch-photo-(2)-960.webp 960w, /assets/optimized/assets-mainpage-quotesimages-city-hall-group-shot---brampton-launch-photo-(2)-1440.webp 1440w, /assets/optimized/assets-mainpage-quotesimages-city-hall-group-shot---brampton-launch-photo-(2)-1920.webp 1920w, /assets/optimized/assets-mainpage-quotesimages-city-hall-group-shot---brampton-launch-photo-(2)-2560.webp 2560w",
+    "width": 3456,
+    "height": 2304
+  },
+  "/assets/mainPage/QuotesImages/DSC_1837.jpg": {
+    "src": "/assets/optimized/assets-mainpage-quotesimages-dsc_1837-2560.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-quotesimages-dsc_1837-240.webp 240w, /assets/optimized/assets-mainpage-quotesimages-dsc_1837-480.webp 480w, /assets/optimized/assets-mainpage-quotesimages-dsc_1837-960.webp 960w, /assets/optimized/assets-mainpage-quotesimages-dsc_1837-1440.webp 1440w, /assets/optimized/assets-mainpage-quotesimages-dsc_1837-1920.webp 1920w, /assets/optimized/assets-mainpage-quotesimages-dsc_1837-2560.webp 2560w",
+    "width": 7780,
+    "height": 5187
+  },
+  "/assets/mainPage/QuotesImages/DSC_4516.jpg": {
+    "src": "/assets/optimized/assets-mainpage-quotesimages-dsc_4516-2560.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-quotesimages-dsc_4516-240.webp 240w, /assets/optimized/assets-mainpage-quotesimages-dsc_4516-480.webp 480w, /assets/optimized/assets-mainpage-quotesimages-dsc_4516-960.webp 960w, /assets/optimized/assets-mainpage-quotesimages-dsc_4516-1440.webp 1440w, /assets/optimized/assets-mainpage-quotesimages-dsc_4516-1920.webp 1920w, /assets/optimized/assets-mainpage-quotesimages-dsc_4516-2560.webp 2560w",
+    "width": 5631,
+    "height": 3747
+  },
+  "/assets/mainPage/QuotesImages/DSC_4553 (1).jpg": {
+    "src": "/assets/optimized/assets-mainpage-quotesimages-dsc_4553-(1)-2560.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-quotesimages-dsc_4553-(1)-240.webp 240w, /assets/optimized/assets-mainpage-quotesimages-dsc_4553-(1)-480.webp 480w, /assets/optimized/assets-mainpage-quotesimages-dsc_4553-(1)-960.webp 960w, /assets/optimized/assets-mainpage-quotesimages-dsc_4553-(1)-1440.webp 1440w, /assets/optimized/assets-mainpage-quotesimages-dsc_4553-(1)-1920.webp 1920w, /assets/optimized/assets-mainpage-quotesimages-dsc_4553-(1)-2560.webp 2560w",
+    "width": 5871,
+    "height": 3906
+  },
+  "/assets/mainPage/built-for-riders-hero.png": {
+    "src": "/assets/optimized/assets-mainpage-built-for-riders-hero-2560.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-built-for-riders-hero-240.webp 240w, /assets/optimized/assets-mainpage-built-for-riders-hero-480.webp 480w, /assets/optimized/assets-mainpage-built-for-riders-hero-960.webp 960w, /assets/optimized/assets-mainpage-built-for-riders-hero-1440.webp 1440w, /assets/optimized/assets-mainpage-built-for-riders-hero-1844.webp 1844w, /assets/optimized/assets-mainpage-built-for-riders-hero-2560.webp 2560w",
+    "width": 1844,
+    "height": 853
+  },
+  "/assets/mainPage/main-pg-riders.png": {
+    "src": "/assets/optimized/assets-mainpage-main-pg-riders-1260.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-main-pg-riders-240.webp 240w, /assets/optimized/assets-mainpage-main-pg-riders-480.webp 480w, /assets/optimized/assets-mainpage-main-pg-riders-960.webp 960w, /assets/optimized/assets-mainpage-main-pg-riders-1260.webp 1260w",
+    "width": 1260,
+    "height": 920
+  },
+  "/assets/mainPage/main-pg-transit.jpeg": {
+    "src": "/assets/optimized/assets-mainpage-main-pg-transit-736.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-main-pg-transit-240.webp 240w, /assets/optimized/assets-mainpage-main-pg-transit-480.webp 480w, /assets/optimized/assets-mainpage-main-pg-transit-736.webp 736w",
+    "width": 736,
+    "height": 497
+  },
+  "/assets/mainPage/metrolinx.jpg": {
+    "src": "/assets/optimized/assets-mainpage-metrolinx-2560.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-metrolinx-240.webp 240w, /assets/optimized/assets-mainpage-metrolinx-480.webp 480w, /assets/optimized/assets-mainpage-metrolinx-960.webp 960w, /assets/optimized/assets-mainpage-metrolinx-1440.webp 1440w, /assets/optimized/assets-mainpage-metrolinx-1920.webp 1920w, /assets/optimized/assets-mainpage-metrolinx-1999.webp 1999w, /assets/optimized/assets-mainpage-metrolinx-2560.webp 2560w",
+    "width": 1999,
+    "height": 1125
+  },
+  "/assets/mainPage/non-profit.png": {
+    "src": "/assets/optimized/assets-mainpage-non-profit-1260.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-non-profit-240.webp 240w, /assets/optimized/assets-mainpage-non-profit-480.webp 480w, /assets/optimized/assets-mainpage-non-profit-960.webp 960w, /assets/optimized/assets-mainpage-non-profit-1260.webp 1260w",
+    "width": 1260,
+    "height": 920
+  },
+  "/assets/mainPage/other/WhatsApp Image 2025-08-09 at 15.09.56.jpeg": {
+    "src": "/assets/optimized/assets-mainpage-other-whatsapp-image-2025-08-09-at-15.09.56-2048.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-other-whatsapp-image-2025-08-09-at-15.09.56-240.webp 240w, /assets/optimized/assets-mainpage-other-whatsapp-image-2025-08-09-at-15.09.56-480.webp 480w, /assets/optimized/assets-mainpage-other-whatsapp-image-2025-08-09-at-15.09.56-960.webp 960w, /assets/optimized/assets-mainpage-other-whatsapp-image-2025-08-09-at-15.09.56-1440.webp 1440w, /assets/optimized/assets-mainpage-other-whatsapp-image-2025-08-09-at-15.09.56-1920.webp 1920w, /assets/optimized/assets-mainpage-other-whatsapp-image-2025-08-09-at-15.09.56-2048.webp 2048w",
+    "width": 2048,
+    "height": 1536
+  },
+  "/assets/mainPage/other/vic-fideli.jpeg": {
+    "src": "/assets/optimized/assets-mainpage-other-vic-fideli-1536.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-other-vic-fideli-240.webp 240w, /assets/optimized/assets-mainpage-other-vic-fideli-480.webp 480w, /assets/optimized/assets-mainpage-other-vic-fideli-960.webp 960w, /assets/optimized/assets-mainpage-other-vic-fideli-1440.webp 1440w, /assets/optimized/assets-mainpage-other-vic-fideli-1536.webp 1536w",
+    "width": 1536,
+    "height": 2048
+  },
+  "/assets/mainPage/our-solutions-carousel/Gemini_Generated_Image_tnpy9stnpy9stnpy.png": {
+    "src": "/assets/optimized/assets-mainpage-our-solutions-carousel-gemini_generated_image_tnpy9stnpy9stnpy-2412.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-our-solutions-carousel-gemini_generated_image_tnpy9stnpy9stnpy-240.webp 240w, /assets/optimized/assets-mainpage-our-solutions-carousel-gemini_generated_image_tnpy9stnpy9stnpy-480.webp 480w, /assets/optimized/assets-mainpage-our-solutions-carousel-gemini_generated_image_tnpy9stnpy9stnpy-960.webp 960w, /assets/optimized/assets-mainpage-our-solutions-carousel-gemini_generated_image_tnpy9stnpy9stnpy-1440.webp 1440w, /assets/optimized/assets-mainpage-our-solutions-carousel-gemini_generated_image_tnpy9stnpy9stnpy-1920.webp 1920w, /assets/optimized/assets-mainpage-our-solutions-carousel-gemini_generated_image_tnpy9stnpy9stnpy-2412.webp 2412w",
+    "width": 2412,
+    "height": 1760
+  },
+  "/assets/mainPage/our-solutions-carousel/ai-ride-guide.png": {
+    "src": "/assets/optimized/assets-mainpage-our-solutions-carousel-ai-ride-guide-2560.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-our-solutions-carousel-ai-ride-guide-240.webp 240w, /assets/optimized/assets-mainpage-our-solutions-carousel-ai-ride-guide-480.webp 480w, /assets/optimized/assets-mainpage-our-solutions-carousel-ai-ride-guide-960.webp 960w, /assets/optimized/assets-mainpage-our-solutions-carousel-ai-ride-guide-1440.webp 1440w, /assets/optimized/assets-mainpage-our-solutions-carousel-ai-ride-guide-1920.webp 1920w, /assets/optimized/assets-mainpage-our-solutions-carousel-ai-ride-guide-2560.webp 2560w",
+    "width": 2816,
+    "height": 1536
+  },
+  "/assets/mainPage/our-solutions-carousel/on-demand-mobility.png": {
+    "src": "/assets/optimized/assets-mainpage-our-solutions-carousel-on-demand-mobility-300.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-our-solutions-carousel-on-demand-mobility-240.webp 240w, /assets/optimized/assets-mainpage-our-solutions-carousel-on-demand-mobility-300.webp 300w",
+    "width": 300,
+    "height": 240
+  },
+  "/assets/mainPage/our-solutions-carousel/toronto-skyline.png": {
+    "src": "/assets/optimized/assets-mainpage-our-solutions-carousel-toronto-skyline-1260.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-our-solutions-carousel-toronto-skyline-240.webp 240w, /assets/optimized/assets-mainpage-our-solutions-carousel-toronto-skyline-480.webp 480w, /assets/optimized/assets-mainpage-our-solutions-carousel-toronto-skyline-960.webp 960w, /assets/optimized/assets-mainpage-our-solutions-carousel-toronto-skyline-1260.webp 1260w",
+    "width": 1260,
+    "height": 920
+  },
+  "/assets/mainPage/our-solutions-hero.png": {
+    "src": "/assets/optimized/assets-mainpage-our-solutions-hero-1844.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-our-solutions-hero-240.webp 240w, /assets/optimized/assets-mainpage-our-solutions-hero-480.webp 480w, /assets/optimized/assets-mainpage-our-solutions-hero-960.webp 960w, /assets/optimized/assets-mainpage-our-solutions-hero-1440.webp 1440w, /assets/optimized/assets-mainpage-our-solutions-hero-1844.webp 1844w",
+    "width": 1844,
+    "height": 853
+  },
+  "/assets/mainPage/partners-carousel/toronto-skyline.png": {
+    "src": "/assets/optimized/assets-mainpage-partners-carousel-toronto-skyline-1260.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-partners-carousel-toronto-skyline-240.webp 240w, /assets/optimized/assets-mainpage-partners-carousel-toronto-skyline-480.webp 480w, /assets/optimized/assets-mainpage-partners-carousel-toronto-skyline-960.webp 960w, /assets/optimized/assets-mainpage-partners-carousel-toronto-skyline-1260.webp 1260w",
+    "width": 1260,
+    "height": 920
+  },
+  "/assets/mainPage/ride-trips-poster.webp": {
+    "src": "/assets/optimized/assets-mainpage-ride-trips-poster-1680.webp",
+    "srcSet": "/assets/optimized/assets-mainpage-ride-trips-poster-240.webp 240w, /assets/optimized/assets-mainpage-ride-trips-poster-480.webp 480w, /assets/optimized/assets-mainpage-ride-trips-poster-960.webp 960w, /assets/optimized/assets-mainpage-ride-trips-poster-1440.webp 1440w, /assets/optimized/assets-mainpage-ride-trips-poster-1680.webp 1680w",
+    "width": 1680,
+    "height": 944
+  },
+  "/assets/partners-transparent/barrie.png": {
+    "src": "/assets/optimized/assets-partners-transparent-barrie-381.webp",
+    "srcSet": "/assets/optimized/assets-partners-transparent-barrie-240.webp 240w, /assets/optimized/assets-partners-transparent-barrie-381.webp 381w",
+    "width": 381,
+    "height": 149
+  },
+  "/assets/partners-transparent/brampton.png": {
+    "src": "/assets/optimized/assets-partners-transparent-brampton-256.webp",
+    "srcSet": "/assets/optimized/assets-partners-transparent-brampton-240.webp 240w, /assets/optimized/assets-partners-transparent-brampton-256.webp 256w",
+    "width": 256,
+    "height": 349
+  },
+  "/assets/partners-transparent/markham.png": {
+    "src": "/assets/optimized/assets-partners-transparent-markham-623.webp",
+    "srcSet": "/assets/optimized/assets-partners-transparent-markham-240.webp 240w, /assets/optimized/assets-partners-transparent-markham-480.webp 480w, /assets/optimized/assets-partners-transparent-markham-623.webp 623w",
+    "width": 623,
+    "height": 600
+  },
+  "/assets/partners-transparent/metrolinx.png": {
+    "src": "/assets/optimized/assets-partners-transparent-metrolinx-1091.webp",
+    "srcSet": "/assets/optimized/assets-partners-transparent-metrolinx-240.webp 240w, /assets/optimized/assets-partners-transparent-metrolinx-480.webp 480w, /assets/optimized/assets-partners-transparent-metrolinx-960.webp 960w, /assets/optimized/assets-partners-transparent-metrolinx-1091.webp 1091w",
+    "width": 1091,
+    "height": 109
+  },
+  "/assets/partners-transparent/scooty-horizontal-logo.png": {
+    "src": "/assets/optimized/assets-partners-transparent-scooty-horizontal-logo-1800.webp",
+    "srcSet": "/assets/optimized/assets-partners-transparent-scooty-horizontal-logo-240.webp 240w, /assets/optimized/assets-partners-transparent-scooty-horizontal-logo-480.webp 480w, /assets/optimized/assets-partners-transparent-scooty-horizontal-logo-960.webp 960w, /assets/optimized/assets-partners-transparent-scooty-horizontal-logo-1440.webp 1440w, /assets/optimized/assets-partners-transparent-scooty-horizontal-logo-1800.webp 1800w",
+    "width": 1800,
+    "height": 484
+  },
+  "/assets/rideguide/rideguide-mark.png": {
+    "src": "/assets/optimized/assets-rideguide-rideguide-mark-436.webp",
+    "srcSet": "/assets/optimized/assets-rideguide-rideguide-mark-240.webp 240w, /assets/optimized/assets-rideguide-rideguide-mark-436.webp 436w",
+    "width": 436,
+    "height": 429
+  },
+  "/assets/rideguide/tour/01-ask.png": {
+    "src": "/assets/optimized/assets-rideguide-tour-01-ask-786.webp",
+    "srcSet": "/assets/optimized/assets-rideguide-tour-01-ask-240.webp 240w, /assets/optimized/assets-rideguide-tour-01-ask-480.webp 480w, /assets/optimized/assets-rideguide-tour-01-ask-786.webp 786w",
+    "width": 786,
+    "height": 1704
+  },
+  "/assets/rideguide/tour/02-plans.png": {
+    "src": "/assets/optimized/assets-rideguide-tour-02-plans-786.webp",
+    "srcSet": "/assets/optimized/assets-rideguide-tour-02-plans-240.webp 240w, /assets/optimized/assets-rideguide-tour-02-plans-480.webp 480w, /assets/optimized/assets-rideguide-tour-02-plans-786.webp 786w",
+    "width": 786,
+    "height": 1704
+  },
+  "/assets/rideguide/tour/03-trip.png": {
+    "src": "/assets/optimized/assets-rideguide-tour-03-trip-786.webp",
+    "srcSet": "/assets/optimized/assets-rideguide-tour-03-trip-240.webp 240w, /assets/optimized/assets-rideguide-tour-03-trip-480.webp 480w, /assets/optimized/assets-rideguide-tour-03-trip-786.webp 786w",
+    "width": 786,
+    "height": 1704
+  },
+  "/assets/rideguide/tour/04-before.png": {
+    "src": "/assets/optimized/assets-rideguide-tour-04-before-786.webp",
+    "srcSet": "/assets/optimized/assets-rideguide-tour-04-before-240.webp 240w, /assets/optimized/assets-rideguide-tour-04-before-480.webp 480w, /assets/optimized/assets-rideguide-tour-04-before-786.webp 786w",
+    "width": 786,
+    "height": 1704
+  },
+  "/assets/rideguide/tour/05-walk.png": {
+    "src": "/assets/optimized/assets-rideguide-tour-05-walk-786.webp",
+    "srcSet": "/assets/optimized/assets-rideguide-tour-05-walk-240.webp 240w, /assets/optimized/assets-rideguide-tour-05-walk-480.webp 480w, /assets/optimized/assets-rideguide-tour-05-walk-786.webp 786w",
+    "width": 786,
+    "height": 1704
+  },
+  "/assets/rideguide/tour/06-platform.png": {
+    "src": "/assets/optimized/assets-rideguide-tour-06-platform-786.webp",
+    "srcSet": "/assets/optimized/assets-rideguide-tour-06-platform-240.webp 240w, /assets/optimized/assets-rideguide-tour-06-platform-480.webp 480w, /assets/optimized/assets-rideguide-tour-06-platform-786.webp 786w",
+    "width": 786,
+    "height": 1704
+  },
+  "/assets/rideguide/tour/07-replanning.png": {
+    "src": "/assets/optimized/assets-rideguide-tour-07-replanning-786.webp",
+    "srcSet": "/assets/optimized/assets-rideguide-tour-07-replanning-240.webp 240w, /assets/optimized/assets-rideguide-tour-07-replanning-480.webp 480w, /assets/optimized/assets-rideguide-tour-07-replanning-786.webp 786w",
+    "width": 786,
+    "height": 1704
+  },
+  "/assets/rideguide/tour/08-ways-on.png": {
+    "src": "/assets/optimized/assets-rideguide-tour-08-ways-on-786.webp",
+    "srcSet": "/assets/optimized/assets-rideguide-tour-08-ways-on-240.webp 240w, /assets/optimized/assets-rideguide-tour-08-ways-on-480.webp 480w, /assets/optimized/assets-rideguide-tour-08-ways-on-786.webp 786w",
+    "width": 786,
+    "height": 1704
+  },
+  "/assets/rideguide/tour/09-back-on-plan.png": {
+    "src": "/assets/optimized/assets-rideguide-tour-09-back-on-plan-786.webp",
+    "srcSet": "/assets/optimized/assets-rideguide-tour-09-back-on-plan-240.webp 240w, /assets/optimized/assets-rideguide-tour-09-back-on-plan-480.webp 480w, /assets/optimized/assets-rideguide-tour-09-back-on-plan-786.webp 786w",
+    "width": 786,
+    "height": 1704
+  },
+  "/assets/rideguide/tour/10-arrived.png": {
+    "src": "/assets/optimized/assets-rideguide-tour-10-arrived-786.webp",
+    "srcSet": "/assets/optimized/assets-rideguide-tour-10-arrived-240.webp 240w, /assets/optimized/assets-rideguide-tour-10-arrived-480.webp 480w, /assets/optimized/assets-rideguide-tour-10-arrived-786.webp 786w",
+    "width": 786,
+    "height": 1704
+  },
+  "/assets/scooty-logo-tm.png": {
+    "src": "/assets/optimized/assets-scooty-logo-tm-500.webp",
+    "srcSet": "/assets/optimized/assets-scooty-logo-tm-240.webp 240w, /assets/optimized/assets-scooty-logo-tm-480.webp 480w, /assets/optimized/assets-scooty-logo-tm-500.webp 500w",
+    "width": 500,
+    "height": 500
+  },
+  "/assets/scooty-website-design.jpg": {
+    "src": "/assets/optimized/assets-scooty-website-design-1024.webp",
+    "srcSet": "/assets/optimized/assets-scooty-website-design-240.webp 240w, /assets/optimized/assets-scooty-website-design-480.webp 480w, /assets/optimized/assets-scooty-website-design-960.webp 960w, /assets/optimized/assets-scooty-website-design-1024.webp 1024w",
+    "width": 1024,
+    "height": 2368
+  },
+  "/go-bus.jpeg": {
+    "src": "/assets/optimized/go-bus-547.webp",
+    "srcSet": "/assets/optimized/go-bus-240.webp 240w, /assets/optimized/go-bus-480.webp 480w, /assets/optimized/go-bus-547.webp 547w",
+    "width": 547,
+    "height": 365
+  },
+  "/icons/appstore-icon.png": {
+    "src": "/assets/optimized/icons-appstore-icon-1024.webp",
+    "srcSet": "/assets/optimized/icons-appstore-icon-240.webp 240w, /assets/optimized/icons-appstore-icon-480.webp 480w, /assets/optimized/icons-appstore-icon-960.webp 960w, /assets/optimized/icons-appstore-icon-1024.webp 1024w",
+    "width": 1024,
+    "height": 1024
+  },
+  "/icons/playstore-icon.png": {
+    "src": "/assets/optimized/icons-playstore-icon-1024.webp",
+    "srcSet": "/assets/optimized/icons-playstore-icon-240.webp 240w, /assets/optimized/icons-playstore-icon-480.webp 480w, /assets/optimized/icons-playstore-icon-960.webp 960w, /assets/optimized/icons-playstore-icon-1024.webp 1024w",
+    "width": 1024,
+    "height": 1024
+  },
+  "/rideguide-logo-transparent.png": {
+    "src": "/assets/optimized/rideguide-logo-transparent-900.webp",
+    "srcSet": "/assets/optimized/rideguide-logo-transparent-240.webp 240w, /assets/optimized/rideguide-logo-transparent-480.webp 480w, /assets/optimized/rideguide-logo-transparent-900.webp 900w",
+    "width": 900,
+    "height": 634
+  },
+  "/rideguide-logo.png": {
+    "src": "/assets/optimized/rideguide-logo-2000.webp",
+    "srcSet": "/assets/optimized/rideguide-logo-240.webp 240w, /assets/optimized/rideguide-logo-480.webp 480w, /assets/optimized/rideguide-logo-960.webp 960w, /assets/optimized/rideguide-logo-1440.webp 1440w, /assets/optimized/rideguide-logo-1920.webp 1920w, /assets/optimized/rideguide-logo-2000.webp 2000w",
+    "width": 2000,
+    "height": 2000
+  },
+  "/ui-inspo/partners-inspo.png": {
+    "src": "/assets/optimized/ui-inspo-partners-inspo-2048.webp",
+    "srcSet": "/assets/optimized/ui-inspo-partners-inspo-240.webp 240w, /assets/optimized/ui-inspo-partners-inspo-480.webp 480w, /assets/optimized/ui-inspo-partners-inspo-960.webp 960w, /assets/optimized/ui-inspo-partners-inspo-1440.webp 1440w, /assets/optimized/ui-inspo-partners-inspo-1920.webp 1920w, /assets/optimized/ui-inspo-partners-inspo-2048.webp 2048w",
+    "width": 2048,
+    "height": 1344
+  },
+  "/ui-inspo/slider-carousel-inspo.webp": {
+    "src": "/assets/optimized/ui-inspo-slider-carousel-inspo-1200.webp",
+    "srcSet": "/assets/optimized/ui-inspo-slider-carousel-inspo-240.webp 240w, /assets/optimized/ui-inspo-slider-carousel-inspo-480.webp 480w, /assets/optimized/ui-inspo-slider-carousel-inspo-960.webp 960w, /assets/optimized/ui-inspo-slider-carousel-inspo-1200.webp 1200w",
+    "width": 1200,
+    "height": 926
+  }
+}

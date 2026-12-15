@@ -1,0 +1,46 @@
+export const products = [
+  {
+    slug: 'micromobility', tag: 'Micromobility', title: 'SCOOTY Micromobility',
+    headline: 'Transit to your doorstep™',
+    sectionTitle: 'Connected to everyday life.', workflowTitle: 'From your door to the platform.',
+    summary: 'On-demand e-scooters and e-bikes that close the first-and-last-kilometre gap.',
+    description: 'On-demand e-scooters and e-bikes that close the first-and-last-kilometre gap, giving every neighbourhood an accessible connection to regional transit.',
+    image: '/assets/Riders/2024MarkhamOVINScootyDemo-046.jpg',
+    alt: 'A helmeted rider on a SCOOTY e-scooter and another on a SCOOTY e-bike, side by side in Markham', position: '78% 62%', accent: '#FEC001',
+    introduction: 'A short ride can open up a much bigger journey. SCOOTY brings vehicles, software, operations and planning together to help communities close the first-and-last-kilometre gap.',
+    features: [
+      { title: 'Find your ride', text: 'Locate nearby SCOOTY vehicles and plan your connection to transit.' },
+      { title: 'Scan and go', text: 'Unlock your vehicle through the app and ride the first kilometre.' },
+      { title: 'Connect your community', text: 'Explore micromobility programs for municipalities, campuses and local destinations.' },
+    ],
+    steps: ['Find a vehicle near you in the SCOOTY app.', 'Check local riding guidance and get ready to ride.', 'Ride to your destination and park responsibly.'],
+    cta: 'Explore rider information', href: '/riders',
+    tagline: 'Closing the first & last-km gap, on demand.',
+    // Launch month and vehicles, from the Partners page.
+    cities: [
+      { city: 'Brampton', slug: 'brampton', meta: 'Launched April 2023 · E-Scooters', image: '/assets/Partners/cities-brampton.png' },
+      { city: 'Barrie', slug: 'barrie', meta: 'Launched June 2024 · E-Bikes', image: '/assets/Partners/cities-barrie.png' },
+      { city: 'Markham', slug: 'markham', meta: 'Launched August 2024 · E-Scooters, E-Bikes', image: '/assets/Partners/cities-markham-2.jpg' },
+      { city: 'Burlington', slug: 'burlington', meta: 'Launched June 2025 · E-Scooters', image: '/assets/Partners/cities-burlington.png' },
+    ],
+  },
+  {
+    slug: 'ai-rideguide', tag: 'AI RideGuide', title: 'SCOOTY AI RideGuide',
+    headline: 'Every mode. One journey.',
+    sectionTitle: 'Guidance for the whole journey.', workflowTitle: 'Plan. Connect. Go.',
+    summary: 'Conversational AI that brings walking, shared mobility and regional transit into one trip.',
+    description: 'Conversational AI that brings walking, shared mobility and regional transit into one trip, with real-time service updates and dynamic routing along the way.',
+    image: '/assets/illustrations/ride-guide.svg',
+    alt: 'RideGuide illustration connecting walking, riding and transit', position: 'center', accent: '#01BDFE', backdrop: '#101b22',
+    introduction: 'Bring the pieces of a transit trip together. AI RideGuide helps commuters find routes, understand service updates and get support along the way.',
+    features: [
+      { title: 'Ask naturally', text: 'Use conversational trip planning to find a way from where you are to where you need to be.' },
+      { title: 'Stay informed', text: 'Use service updates to understand changes that affect your journey.' },
+      { title: 'Connect the journey', text: 'Bring walking, shared mobility and regional transit into your trip planning.' },
+    ],
+    steps: ['Start with your destination and a question about your trip.', 'Explore routes and relevant service information.', 'Get guidance as your travel plans change.'],
+    cta: 'Explore partnership opportunities', href: '/partners',
+    tagline: 'Conversational, real-time transit intelligence.',
+    cities: [],
+  },
+];
