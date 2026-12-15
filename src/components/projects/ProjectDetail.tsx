@@ -5,7 +5,6 @@ import { useState, useEffect } from 'react';
 import { 
   ArrowLeft, 
   ArrowRight, 
-  ExternalLink, 
   Github, 
   Calendar, 
   Users, 

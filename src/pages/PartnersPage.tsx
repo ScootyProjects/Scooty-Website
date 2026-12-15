@@ -352,7 +352,7 @@ export const PartnersPage = () => {
   };
 
   const [heroRef, heroInView] = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [contentRef, contentInView] = useInView({ triggerOnce: true, threshold: 0.1 });
+  const [contentRef] = useInView({ triggerOnce: true, threshold: 0.1 });
   const [valuesRef, valuesInView] = useInView({ triggerOnce: true, threshold: 0.05 });
   const [bringRef, bringInView] = useInView({ triggerOnce: true, threshold: 0.05 });
   const [locationsRef, locationsInView] = useInView({ triggerOnce: true, threshold: 0.05 });

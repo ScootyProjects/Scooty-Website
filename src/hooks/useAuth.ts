@@ -14,7 +14,7 @@ export const useAuth = () => {
     setLoading(false);
   }, []);
 
-  const login = async (email: string, password: string) => {
+  const login = async (email: string, _password: string) => {
     // Mock login implementation
     const mockUser: User = {
       id: '1',
@@ -29,7 +29,7 @@ export const useAuth = () => {
     return mockUser;
   };
 
-  const signup = async (name: string, email: string, password: string) => {
+  const signup = async (name: string, email: string, _password: string) => {
     // Mock signup implementation
     const mockUser: User = {
       id: Date.now().toString(),

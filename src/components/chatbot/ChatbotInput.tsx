@@ -22,7 +22,6 @@ interface ChatbotInputProps {
 export const ChatbotInput: React.FC<ChatbotInputProps> = ({
   onSendMessage,
   onFileUpload,
-  onVoiceMessage,
   disabled = false,
   placeholder = "Type your message..."
 }) => {

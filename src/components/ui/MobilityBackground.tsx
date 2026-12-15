@@ -106,7 +106,7 @@ export const MobilityBackground = ({ opacity = 0.85 }: MobilityBackgroundProps) 
 
     /* ── Generate arcs ──────────────────────────────────────────────────── */
     const arcs: Arc[] = Array.from({ length: ARC_COUNT }, (_, i) => {
-      let a = Math.floor(rnd(0, NODE_COUNT));
+      const a = Math.floor(rnd(0, NODE_COUNT));
       let b = Math.floor(rnd(0, NODE_COUNT));
       while (b === a) b = Math.floor(rnd(0, NODE_COUNT));
 

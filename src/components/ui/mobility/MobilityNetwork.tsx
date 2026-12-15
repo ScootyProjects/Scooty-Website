@@ -57,6 +57,7 @@ export function MobilityNetwork({ focus, onLayout, clearRoute, riderEvery, varia
     const ctx = context;
     const background = baseContext;
     const surface = canvas;
+    const ground = base;
     const container = host;
     const scene = createMobilityScene();
     if (riderEveryRef.current && riderEveryRef.current > 1) thinRiders(scene.traffic, riderEveryRef.current);
@@ -131,8 +132,8 @@ export function MobilityNetwork({ focus, onLayout, clearRoute, riderEvery, varia
       height = rect.height;
       compact = nextCompact;
       dpr = nextDpr;
-      surface.width = base.width = Math.round(width * dpr);
-      surface.height = base.height = Math.round(height * dpr);
+      surface.width = ground.width = Math.round(width * dpr);
+      surface.height = ground.height = Math.round(height * dpr);
       // Cover the full hero while keeping the city and river in view.
       const target = focusRef.current;
       scale = Math.max(width / MAP_WIDTH, height / MAP_HEIGHT) * 1.08 * (compact && target?.compactZoom ? target.compactZoom : 1);

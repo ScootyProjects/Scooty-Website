@@ -12,12 +12,12 @@ export const RAIL_COLUMNS = [0, 6];
 
 /** Every crossing is a double-leaf drawbridge hinged at each bank, so the yacht can sail the whole river. */
 export type Crossing = { x: number; halfWidth: number; kind: 'road' | 'rail'; arch?: boolean };
-export const CROSSINGS: Crossing[] = [
+export const CROSSINGS: Crossing[] = ([
   ...RAIL_COLUMNS.map(col => ({ x: col * BLOCK + 88, halfWidth: 14, kind: 'rail' as const })),
   { x: 2 * BLOCK, halfWidth: 17, kind: 'road' },
   { x: 5 * BLOCK, halfWidth: 17, kind: 'road', arch: true },
   { x: 8 * BLOCK, halfWidth: 17, kind: 'road' },
-].sort((a, b) => a.x - b.x);
+] satisfies Crossing[]).sort((a, b) => a.x - b.x);
 /** Leaves hinge just inside each abutment; the lift is capped at 72°. */
 export const LEAF = { north: RIVER.top - 6, south: RIVER.bottom + 6, maxAngle: 72 * Math.PI / 180 };
 

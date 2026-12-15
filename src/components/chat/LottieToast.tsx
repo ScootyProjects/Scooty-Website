@@ -1,6 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import Lottie from 'lottie-react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { X } from 'lucide-react';
 
 export interface ToastProps {
@@ -10,7 +10,7 @@ export interface ToastProps {
   message: string;
   duration?: number;
   onDismiss: (id: string) => void;
-  animationData: any;
+  animationData: unknown;
   position?: 'top-right' | 'top-left' | 'bottom-right' | 'bottom-left';
 }
 
