@@ -1,6 +1,6 @@
 import { SiteImage } from './SiteImage';
 
-// `position` frames the 4:3 figure; `widePosition` frames the Riders page's 16:9 carousel card.
+// `position` frames the guide pages' 4:3 photo; `widePosition` frames the Riders page's 16:9 carousel card.
 const visuals: Record<string, { src: string; alt: string; caption: string; position?: string; widePosition?: string }> = {
   'getting-started': {
     src: '/assets/Riders/DSC02472.JPG',
@@ -34,18 +34,24 @@ const visuals: Record<string, { src: string; alt: string; caption: string; posit
   },
 };
 
-export function RiderCategoryImage({ topic, eager = false }: { topic: string; eager?: boolean }) {
+/**
+ * The topic's photo filling whatever frame it is put in, for the guide pages. With `caption` its line
+ * sits on a dark pill along the bottom, legible over any photo; without, the photo is decoration.
+ */
+export function RiderCategoryPhoto({ topic, caption = false, sizes = '(min-width: 1024px) 560px, 100vw' }: { topic: string; caption?: boolean; sizes?: string }) {
   const visual = visuals[topic];
   if (!visual) return null;
+  const photo = (
+    <SiteImage src={visual.src} alt={caption ? visual.alt : ''} className="h-full w-full object-cover" style={{ objectPosition: visual.position ?? 'center' }} sizes={sizes} loading={caption ? 'eager' : 'lazy'} />
+  );
+  if (!caption) return photo;
   return (
-    <figure className="rider-category-figure">
-      <div className="rider-category-photo">
-        <SiteImage src={visual.src} alt={visual.alt} className="w-full h-full object-cover" style={{ objectPosition: visual.position ?? 'center' }} sizes="(min-width: 1024px) 560px, 100vw" loading={eager ? 'eager' : 'lazy'} />
-      </div>
-      {topic === 'vehicles' && <div className="rider-category-scooter">
-        <SiteImage src="/assets/Cities/Burlington/burlington-scooters.png" alt="SCOOTY electric scooters with wide decks and handlebar displays" className="w-full h-full object-cover" style={{ objectPosition: '50% 68%' }} sizes="(min-width: 1024px) 560px, 100vw" />
-      </div>}
-      <figcaption className="rider-category-caption"><span aria-hidden="true" />{visual.caption}</figcaption>
+    <figure className="relative h-full w-full">
+      {photo}
+      <figcaption className="absolute inset-x-3 bottom-3 flex items-center gap-2.5 rounded-full bg-[#0d0f0c]/80 px-4 py-2.5 text-[13px] font-semibold leading-snug text-white backdrop-blur-md">
+        <span aria-hidden className="h-2 w-2 flex-none rounded-full bg-[#FEC001]" />
+        {visual.caption}
+      </figcaption>
     </figure>
   );
 }
