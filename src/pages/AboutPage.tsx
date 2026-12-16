@@ -224,7 +224,7 @@ export const AboutPage = () => {
     <div className="min-h-screen bg-white dark:bg-black">
 
       {/* ── HERO ── */}
-      <section className="page-hero relative overflow-hidden">
+      <section data-toc="Intro" className="page-hero relative overflow-hidden">
         {/* Background image */}
         <SiteImage
           src="/assets/About/2024MarkhamOVINScootyDemo-031.jpg"
@@ -262,7 +262,7 @@ export const AboutPage = () => {
       </section>
 
       {/* ── TAB CARDS ── */}
-      <section ref={contentRef} className="py-10 bg-gray-50 dark:bg-navy-900">
+      <section ref={contentRef} data-toc="Who we are" className="py-10 bg-gray-50 dark:bg-navy-900">
         {/* Tab nav — sits below the hero, above the tab cards */}
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
           <motion.div
@@ -331,7 +331,7 @@ export const AboutPage = () => {
       </section>
 
       {/* ── OUR MISSION ── */}
-      <section ref={missionRef} className="py-24 bg-white dark:bg-black">
+      <section ref={missionRef} data-toc="Mission" className="py-24 bg-white dark:bg-black">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 40 }}
@@ -381,7 +381,7 @@ export const AboutPage = () => {
       <CanadaStory />
 
       {/* ── SOCIALS ── */}
-      <section ref={socialsRef} className="py-24 bg-gray-50 dark:bg-navy-900">
+      <section ref={socialsRef} data-toc="Follow the journey" className="py-24 bg-gray-50 dark:bg-navy-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 40 }}

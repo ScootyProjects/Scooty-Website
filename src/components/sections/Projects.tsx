@@ -247,7 +247,7 @@ export const Projects = () => {
       <CoreValues />
 
       {/* ── GOVERNMENT QUOTES ── */}
-      <div ref={quotesRef} data-glide-stop className="py-16 sm:py-24 ls:py-8 border-t border-gray-100 dark:border-white/[0.05]">
+      <div ref={quotesRef} data-glide-stop data-toc="What people say" className="py-16 sm:py-24 ls:py-8 border-t border-gray-100 dark:border-white/[0.05]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
             initial={{ opacity: 0, y: 10 }}
@@ -359,7 +359,7 @@ export const Projects = () => {
       </AnimatePresence>
 
       {/* ── CASE STUDIES ── */}
-      <div data-glide-stop className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 ls:py-8">
+      <div data-glide-stop data-toc="Case studies" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 ls:py-8">
         <motion.div
           initial={{ opacity: 0, y: 10 }}
           animate={inView ? { opacity: 1, y: 0 } : {}}

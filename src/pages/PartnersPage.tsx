@@ -323,7 +323,7 @@ const proudPartners = [
 ];
 
 const ProudPartnersMarquee = () => (
-  <section className="relative z-10 py-20 sm:py-28 bg-gray-50 dark:bg-black border-t border-gray-100 dark:border-white/[0.05] overflow-hidden">
+  <section data-toc="Partners" className="relative z-10 py-20 sm:py-28 bg-gray-50 dark:bg-black border-t border-gray-100 dark:border-white/[0.05] overflow-hidden">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12 sm:mb-16 text-center">
       <h2 className="text-3xl sm:text-4xl font-bold font-display text-gray-900 dark:text-white tracking-tight">
         Our Proud <span className="text-[#FEC001]">Partners</span>
@@ -362,7 +362,7 @@ export const PartnersPage = () => {
   return (
     <div className="relative min-h-screen bg-white dark:bg-black">
       {/* ── HERO ── */}
-      <section className="page-hero relative z-10 overflow-hidden">
+      <section data-toc="Intro" className="page-hero relative z-10 overflow-hidden">
         {/* Background image */}
         <SiteImage
           src="/assets/Partners/partner-img.jpg"
@@ -416,7 +416,7 @@ export const PartnersPage = () => {
       </section>
 
       {/* ── TAB CARDS ── */}
-      <section ref={contentRef} className="relative z-10 py-10 bg-gray-50 dark:bg-black overflow-hidden">
+      <section ref={contentRef} data-toc="Solutions" className="relative z-10 py-10 bg-gray-50 dark:bg-black overflow-hidden">
         {/* Tab nav — sits below the hero, above the tab cards */}
         <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pb-10">
           <motion.div
@@ -489,7 +489,7 @@ export const PartnersPage = () => {
       <ProudPartnersMarquee />
 
       {/* ── CORE VALUES ── */}
-      <section ref={valuesRef} className="relative z-10 py-24 bg-white dark:bg-black overflow-hidden">
+      <section ref={valuesRef} data-toc="Core values" className="relative z-10 py-24 bg-white dark:bg-black overflow-hidden">
         <div className="absolute inset-0 pointer-events-none opacity-0 dark:opacity-[0.07]" style={{ backgroundImage: 'radial-gradient(circle, rgba(234,179,8,0.8) 1px, transparent 1px)', backgroundSize: '28px 28px' }} />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -550,7 +550,7 @@ export const PartnersPage = () => {
       </section>
 
       {/* ── WHAT WE BRING ── */}
-      <section ref={bringRef} className="relative z-10 py-24 bg-gray-50 dark:bg-black overflow-hidden">
+      <section ref={bringRef} data-toc="What we bring" className="relative z-10 py-24 bg-gray-50 dark:bg-black overflow-hidden">
         <div className="absolute inset-0 pointer-events-none opacity-0 dark:opacity-[0.07]" style={{ backgroundImage: 'radial-gradient(circle, rgba(234,179,8,0.8) 1px, transparent 1px)', backgroundSize: '28px 28px' }} />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <motion.div
@@ -600,7 +600,7 @@ export const PartnersPage = () => {
       </section>
 
       {/* ── CURRENT LOCATIONS ── */}
-      <section ref={locationsRef} className="relative z-10 py-24 bg-black overflow-hidden">
+      <section ref={locationsRef} data-toc="Locations" className="relative z-10 py-24 bg-black overflow-hidden">
         <div className="absolute inset-0 opacity-[0.07]"
           style={{
             backgroundImage: 'radial-gradient(circle, rgba(234,179,8,0.8) 1px, transparent 1px)',
@@ -737,7 +737,7 @@ export const PartnersPage = () => {
       </section>
 
       {/* ── SAFETY & OPERATIONS ── */}
-      <section ref={safetyRef} className="relative z-10 py-24 bg-white dark:bg-black overflow-hidden">
+      <section ref={safetyRef} data-toc="Safety & operations" className="relative z-10 py-24 bg-white dark:bg-black overflow-hidden">
         <div className="absolute inset-0 pointer-events-none opacity-0 dark:opacity-[0.07]" style={{ backgroundImage: 'radial-gradient(circle, rgba(234,179,8,0.8) 1px, transparent 1px)', backgroundSize: '28px 28px' }} />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
@@ -790,7 +790,7 @@ export const PartnersPage = () => {
       </section>
 
       {/* ── CTA ── */}
-      <section className="relative z-10 py-24 bg-primary-500 overflow-hidden">
+      <section data-toc="Partner with SCOOTY" className="relative z-10 py-24 bg-primary-500 overflow-hidden">
         <div
           className="absolute inset-0 opacity-[0.06]"
           style={{

@@ -35,7 +35,7 @@ const Reveal = ({ children, delay = 0, className }: { children: ReactNode; delay
 /* ── 2. How it works: Plan. Connect. Go., played out on a trip ──────────────────────────────── */
 
 const Story = ({ storyRef }: { storyRef: (el: HTMLElement | null) => void }) => (
-  <section ref={storyRef} id="how-it-works" className="pb-16 pt-28 sm:py-20 lg:py-12">
+  <section ref={storyRef} id="how-it-works" data-toc="How it works" className="pb-16 pt-28 sm:py-20 lg:py-12">
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <RideGuideStory title={rideGuide.workflowTitle} />
     </div>
@@ -48,6 +48,7 @@ const Contact = ({ contactRef }: { contactRef: (el: HTMLElement | null) => void 
   <section
     ref={contactRef}
     id="contact"
+    data-toc="Contact"
     className="relative overflow-hidden pb-16 pt-28 sm:py-24"
     style={{ background: `radial-gradient(ellipse 55% 50% at 80% 50%, ${BLUE}33, transparent 70%), linear-gradient(180deg, #07182b 0%, #050f1c 100%)` }}
   >

@@ -38,7 +38,7 @@ const Reveal = ({ children, delay = 0, className }: { children: ReactNode; delay
 
 /** A full-screen scene of the product, its name and what it is. */
 const Hero = ({ product, look, onCue }: { product: Product; look: Look; onCue: () => void }) => (
-  <section className="relative isolate min-h-[100svh] overflow-hidden" style={{ background: '#0d1424', justifyContent: 'flex-end' }}>
+  <section data-toc="Intro" className="relative isolate min-h-[100svh] overflow-hidden" style={{ background: '#0d1424', justifyContent: 'flex-end' }}>
     {product.slug === 'ai-rideguide' ? (
       <RideGuideScene play />
     ) : (
@@ -78,7 +78,7 @@ const Hero = ({ product, look, onCue }: { product: Product; look: Look; onCue: (
 
 /** The product working, beside what it does. Dark in both themes: the demos' phones are made for it. */
 const TryIt = ({ product, look }: { product: Product; look: Look }) => (
-  <section className="relative overflow-hidden pb-16 pt-28 sm:py-20" style={{ background: '#0b1016' }}>
+  <section data-toc="How it works" className="relative overflow-hidden pb-16 pt-28 sm:py-20" style={{ background: '#0b1016' }}>
     <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
       <Reveal>
         <p className="mb-3 text-sm font-bold" style={{ color: look.accent }}>{product.tagline}</p>
@@ -100,7 +100,7 @@ const TryIt = ({ product, look }: { product: Product; look: Look }) => (
 
 const Steps = ({ product, look }: { product: Product; look: Look }) => (
   // On their own the steps are a band; with the cities under them they fill a screen.
-  <section {...(product.cities.length ? {} : { 'data-scene-band': true })} className="pb-16 pt-28 sm:py-24">
+  <section {...(product.cities.length ? {} : { 'data-scene-band': true })} data-toc="Step by step" className="pb-16 pt-28 sm:py-24">
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
       <Reveal><h2 className="font-display font-bold tracking-tight text-gray-900 dark:text-white">{product.workflowTitle}</h2></Reveal>
       <ol className="mt-10 grid gap-8 md:grid-cols-3 md:gap-6">
@@ -142,7 +142,7 @@ const Steps = ({ product, look }: { product: Product; look: Look }) => (
 );
 
 const NextStep = ({ product, look, other }: { product: Product; look: Look; other?: Product }) => (
-  <section data-scene-band className="py-16 text-black sm:py-20" style={{ background: look.accent }}>
+  <section data-scene-band data-toc="Partnerships" className="py-16 text-black sm:py-20" style={{ background: look.accent }}>
     <div className="mx-auto flex max-w-7xl flex-col gap-8 px-4 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
       <h2 className="max-w-2xl font-display font-bold tracking-tight" style={{ textShadow: 'none' }}>Explore partnership opportunities</h2>
       <div className="flex flex-wrap gap-3">
