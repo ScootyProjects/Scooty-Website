@@ -17,6 +17,7 @@ const PageGlide = () => {
 
 import { MotionConfig } from 'framer-motion';
 import { usePageGlide } from './hooks/usePageGlide';
+import { PageContents } from './components/ui/PageContents';
 import { ErrorBoundary } from './components/ui/ErrorBoundary';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
@@ -90,6 +91,7 @@ function App() {
             </Routes>
           </main>
 
+          <PageContents />
           <Footer />
         </div>
       </Router>

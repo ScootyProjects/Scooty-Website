@@ -20,6 +20,11 @@ const COMMIT_PX = 12; // travel that starts a glide straight away
 const SETTLE_PX = 4; // a shorter gesture still glides once it ends: one slow notch of a mouse wheel is this small
 const MIN_SWIPE_GAP_MS = 300; // one swipe never starts two glides inside this window
 
+const GLIDE_RATE = 12; // the pull toward a stop, per second: one screen is half crossed in 0.14s and all but there in 0.55s
+const LONG_GLIDE_EASE = 0.25; // each doubling of the distance past one screen eases the pull this much, so a long jump isn't a blur
+const REST_PX = 0.5; // this close to the target,
+const REST_SPEED = 24; // and this slow in px a second, the last step can't be seen
+
 export type Part = {
   /** In document coordinates. */
   top: number;
@@ -52,6 +57,43 @@ export function stopAfter(stops: number[], y: number, direction: number): number
     ? stops.find((stop) => stop > y + NEAR_STOP_PX)
     : [...stops].reverse().find((stop) => stop < y - NEAR_STOP_PX);
 }
+
+/**
+ * Where a glide asked for now should land. One already heading that way is sent a stop further, so
+ * quick repeats carry on as one movement; anything else sets off from where the page is, which also
+ * turns a glide around. Undefined when there is nowhere further to go.
+ */
+export function glideHeading(stops: number[], y: number, heading: number | null, direction: number) {
+  const from = heading !== null && Math.sign(heading - y) === direction ? heading : y;
+  return stopAfter(stops, from, direction);
+}
+
+/** How hard a glide of this length pulls toward its target, per second. */
+export const glideRate = (distance: number, viewHeight: number) =>
+  GLIDE_RATE / (1 + LONG_GLIDE_EASE * Math.log2(Math.max(1, distance / viewHeight)));
+
+export type GlideMotion = {
+  y: number;
+  /** In px a second. */
+  velocity: number;
+};
+
+/**
+ * Moves a glide on by `seconds`, as a critically damped spring: it answers at once, lands softly
+ * without overshooting, and keeps its speed when the target changes mid-flight, so a repeat or a
+ * turn-around bends the movement instead of restarting it. The closed form, not an approximation
+ * stepped each frame, so the path is the same at any frame rate.
+ */
+export function glideStep({ y, velocity }: GlideMotion, target: number, rate: number, seconds: number): GlideMotion {
+  const offset = y - target;
+  const pull = velocity + rate * offset;
+  const decay = Math.exp(-rate * seconds);
+  return { y: target + (offset + pull * seconds) * decay, velocity: (velocity - rate * pull * seconds) * decay };
+}
+
+/** Whether a glide has all but arrived. */
+export const glideAtRest = ({ y, velocity }: GlideMotion, target: number) =>
+  Math.abs(y - target) < REST_PX && Math.abs(velocity) < REST_SPEED;
 
 export type GlideSample = {
   dx: number;

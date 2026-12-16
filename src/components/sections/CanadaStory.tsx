@@ -148,6 +148,7 @@ export const CanadaStory = () => {
     <motion.div
       ref={(el) => { ref.current = el; viewRef(el); }}
       data-glide-stop
+      data-toc="Built in Canada"
       className="relative"
       // Inline, so it wins over the page-glide rule that would centre (and so un-pin) the stage.
       style={{ height: `calc(100svh + ${PIN})`, display: 'block', minHeight: 0, backgroundColor: background }}

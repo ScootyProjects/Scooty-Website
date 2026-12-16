@@ -477,7 +477,7 @@ export const CityPage = () => {
     <div className="min-h-screen bg-white dark:bg-black">
 
       {/* ── HERO ── */}
-      <section ref={heroSectionRef} className="page-hero relative flex flex-col overflow-hidden">
+      <section ref={heroSectionRef} data-toc="Intro" className="page-hero relative flex flex-col overflow-hidden">
         <motion.img
           {...imageProps(data.heroImage)}
           // 120% of the screen tall and cropped to cover, then zoomed while scrolling: wider than the viewport.

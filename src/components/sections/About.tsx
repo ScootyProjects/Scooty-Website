@@ -241,7 +241,7 @@ export const About = () => {
   const [socialsRef, socialsInView] = useSection();
 
   return (
-    <section id="about">
+    <section id="about" data-toc="Stay in motion">
 
       {/* ── SOCIALS ── */}
       <div ref={socialsRef} className="relative isolate overflow-hidden" style={{ paddingBlock: 'clamp(150px, 18vw, 200px)' }}>

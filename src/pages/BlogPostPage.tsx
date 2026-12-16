@@ -12,7 +12,8 @@ const Block = ({ block, accent }: { block: ArticleBlock; accent: string }) => {
   switch (block.type) {
     case 'heading':
       return (
-        <h2 className="mb-3 mt-10 font-masthead text-xl font-black tracking-tight text-gray-900 dark:text-white sm:text-2xl">
+        // An empty data-toc lists the heading in the page contents rail (PageContents.tsx) under its own text.
+        <h2 data-toc="" className="mb-3 mt-10 scroll-mt-28 font-masthead text-xl font-black tracking-tight text-gray-900 dark:text-white sm:text-2xl">
           {block.text}
         </h2>
       );
@@ -114,7 +115,7 @@ export const BlogPostPage = () => {
   return (
     <div className="min-h-screen bg-white dark:bg-black">
       {/* ── Hero ── */}
-      <section className="page-hero relative overflow-hidden">
+      <section data-toc="Intro" className="page-hero relative overflow-hidden">
         <div className="absolute inset-0">
           <SiteImage
             src={post.image}
@@ -225,7 +226,7 @@ export const BlogPostPage = () => {
 
       {/* ── Keep reading ── */}
       {related.length > 0 && (
-        <section className="border-t border-gray-200 bg-gray-50 py-14 dark:border-white/10 dark:bg-black">
+        <section data-toc="Keep reading" className="border-t border-gray-200 bg-gray-50 py-14 dark:border-white/10 dark:bg-black">
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
             <div className="mb-6 flex items-center gap-3">
               <span className="h-px w-8 bg-[#FEC001]" />

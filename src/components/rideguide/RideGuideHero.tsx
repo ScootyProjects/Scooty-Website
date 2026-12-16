@@ -68,6 +68,7 @@ export const RideGuideHero = ({
   return (
     <section
       ref={heroRef}
+      data-toc="Intro"
       className="relative isolate min-h-[100svh] overflow-hidden"
       style={{
         justifyContent: 'center',

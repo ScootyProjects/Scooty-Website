@@ -256,6 +256,7 @@ export const Services = () => {
   return (
     <section
       id="services"
+      data-toc="Platform"
       ref={sectionRef}
       aria-labelledby="solutions-heading"
       className="relative"

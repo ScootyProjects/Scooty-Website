@@ -1,8 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import type { CSSProperties } from 'react';
-import { AnimatePresence, LayoutGroup, easeOut, motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
-import type { MotionValue } from 'framer-motion';
-import { useInView } from 'react-intersection-observer';
+import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
 import { Handshake, Heart, Plus, Shield } from 'lucide-react';
 
 const REVEAL_EASE: [number, number, number, number] = [0.16, 1, 0.3, 1];
@@ -57,32 +55,16 @@ const knock = (i: number, selected: number | null, wide: boolean) => {
     : { x: dir * 12, y: 0, rotate: dir * 2.5, scale: 0.95, opacity: 0.55, transition: hit };
 };
 
-/** Where each card flies in from: the left edge, the bottom, the right edge. */
-const ENTRY = [
-  { x: ['-115vw', '0vw'], y: ['8vh', '0vh'], rotate: [-28, 0] },
-  { x: ['0vw', '0vw'], y: ['110vh', '0vh'], rotate: [12, 0] },
-  { x: ['115vw', '0vw'], y: ['8vh', '0vh'], rotate: [28, 0] },
-];
-
 const ValueCard = ({
-  v, i, selected, onToggle, wide, pinned, progress, copyRef,
+  v, i, selected, onToggle, wide, copyRef,
 }: {
   v: (typeof coreValues)[number];
   i: number;
   selected: number | null;
   onToggle: (i: number) => void;
   wide: boolean;
-  pinned: boolean;
-  progress: MotionValue<number>;
   copyRef: (el: HTMLDivElement | null) => void;
 }) => {
-  // Scroll-scrubbed entrance, staggered so the cards land one after another.
-  const range = [0.04 + i * 0.14, 0.5 + i * 0.14];
-  const e = ENTRY[i % ENTRY.length];
-  const x = useTransform(progress, range, e.x, { ease: easeOut });
-  const y = useTransform(progress, range, e.y, { ease: easeOut });
-  const rotate = useTransform(progress, range, e.rotate, { ease: easeOut });
-
   const isOpen = selected === i;
   const isCourtesy = v.title === 'Courtesy';
   const card = isCourtesy
@@ -97,11 +79,8 @@ const ValueCard = ({
   return (
     <motion.div
       layout
-      style={pinned ? { x, y, rotate, zIndex: isOpen ? 10 : 1 } : { zIndex: isOpen ? 10 : 1 }}
-      initial={pinned ? false : { opacity: 0, x: i % 2 ? 60 : -60 }}
-      whileInView={pinned ? undefined : { opacity: 1, x: 0 }}
-      viewport={{ once: true, amount: 0.3 }}
-      transition={{ layout: { type: 'spring', stiffness: 300, damping: 30 }, default: { duration: 0.6, ease: REVEAL_EASE } }}
+      style={{ zIndex: isOpen ? 10 : 1 }}
+      transition={{ layout: { type: 'spring', stiffness: 300, damping: 30 } }}
       className={`relative ${wide ? '' : 'w-full'}`}
     >
       <motion.div
@@ -176,16 +155,12 @@ const ValueCard = ({
   );
 };
 
-/** Extra scroll the stage stays pinned for while the cards fly in; one glide plays it through. */
-const PIN = '80svh';
-
+/**
+ * The three values, side by side. The cards are simply there when the section arrives, like any other
+ * part of the page; the only movement is a card opening when it is asked to.
+ */
 export const CoreValues = () => {
-  const outerRef = useRef<HTMLDivElement>(null);
   const wide = useMediaQuery('(min-width: 768px)');
-  const reduce = useReducedMotion();
-  const pinned = wide && !reduce;
-  const { scrollYProgress } = useScroll({ target: outerRef, offset: ['start start', 'end end'] });
-  const [headingRef, headingInView] = useInView({ triggerOnce: true, threshold: 0.2 });
   const [selected, setSelected] = useState<number | null>(null);
   const toggle = (i: number) => setSelected((s) => (s === i ? null : i));
 
@@ -201,22 +176,10 @@ export const CoreValues = () => {
   }, []);
 
   return (
-    <div
-      ref={outerRef}
-      data-glide-stop
-      className="relative"
-      // Inline, so it wins over the page-glide rule that would centre (and so un-pin) the stage.
-      style={pinned ? { height: `calc(100svh + ${PIN})`, display: 'block', minHeight: 0 } : undefined}
-    >
-      <div className={pinned ? 'sticky top-0 h-[100svh] min-h-[640px] flex flex-col justify-center overflow-clip py-16' : 'py-16 sm:py-24'}>
-        <motion.div
-          ref={headingRef}
-          layout="position"
-          initial={{ opacity: 0, y: 10 }}
-          animate={headingInView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.6, ease: REVEAL_EASE }}
-          className="text-center mb-10 sm:mb-14 px-4"
-        >
+    <div data-glide-stop data-toc="Core values" className="relative">
+      <div className="py-16 sm:py-24">
+        {/* layout: the heading keeps its place smoothly as an opening card makes the row taller. */}
+        <motion.div layout="position" className="text-center mb-10 sm:mb-14 px-4">
           <p className="text-xs font-bold tracking-[0.2em] text-[#FEC001] uppercase mb-3">Our Operating Principles</p>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold font-display text-gray-900 dark:text-white mb-4 tracking-tight">
             SCOOTY <span className="text-[#FEC001]">Core Values</span>
@@ -236,8 +199,6 @@ export const CoreValues = () => {
                 selected={selected}
                 onToggle={toggle}
                 wide={wide}
-                pinned={pinned}
-                progress={scrollYProgress}
                 copyRef={(el) => { copyRefs.current[i] = el; }}
               />
             ))}

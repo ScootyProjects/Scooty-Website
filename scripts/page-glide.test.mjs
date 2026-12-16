@@ -13,7 +13,7 @@ function compile(file, globals = {}) {
   return exports;
 }
 const carousel = compile('src/components/ui/carouselWheel.ts');
-const { computeStops, createGlideGesture, stopAfter } = compile('src/components/ui/pageGlide.ts', { require: () => carousel });
+const { computeStops, createGlideGesture, glideAtRest, glideHeading, glideRate, glideStep, stopAfter } = compile('src/components/ui/pageGlide.ts', { require: () => carousel });
 
 // A real viewport, 900px tall, with every part a full-screen scene.
 const stopsOf = (parts, maxScroll) => [...computeStops(parts, 900, maxScroll)];
@@ -129,4 +129,80 @@ test('sideways gestures and pages with nowhere to go are left to the browser', (
   const stuck = replay([{ dy: 100, time: 1000 }], () => false);
   assert.deepEqual(stuck.glides, []);
   assert.deepEqual(stuck.prevented, [false]);
+});
+
+/** Plays a glide from rest, frame by frame, until it rests or `limit` seconds pass. */
+function play(from, target, { fps = 120, limit = 3, rate = glideRate(Math.abs(target - from), 900) } = {}) {
+  let motion = { y: from, velocity: 0 };
+  const path = [{ time: 0, ...motion }];
+  for (let frame = 1; frame / fps <= limit; frame++) {
+    motion = glideStep(motion, target, rate, 1 / fps);
+    path.push({ time: frame / fps, ...motion });
+    if (glideAtRest(motion, target)) break;
+  }
+  return path;
+}
+/** When a path first covers this share of the way from its start to `target`. */
+const reached = (path, target, share) => path.find((p) => Math.abs(p.y - path[0].y) >= Math.abs(target - path[0].y) * share).time;
+
+test('a glide answers in its first frame and is nearly there in half a second', () => {
+  const path = play(0, 900);
+  assert.ok(path[1].y > 1, 'it has moved after one frame');
+  assert.ok(reached(path, 900, 0.5) < 0.16, 'half way in under 0.16s');
+  assert.ok(reached(path, 900, 0.9) < 0.35, 'nine tenths in under 0.35s');
+  assert.ok(reached(path, 900, 0.99) < 0.6, 'all but there in under 0.6s');
+  assert.ok(path[path.length - 1].time < 1, 'and at rest within a second');
+});
+
+test('a glide never overshoots or backs up on the way to its stop', () => {
+  for (const [from, target] of [[0, 900], [1800, 900], [0, 7200]]) {
+    const path = play(from, target);
+    const sign = Math.sign(target - from);
+    for (let i = 1; i < path.length; i++) {
+      assert.ok((path[i].y - path[i - 1].y) * sign >= 0, 'always moving toward the stop');
+      assert.ok((target - path[i].y) * sign >= 0, 'never past it');
+    }
+  }
+});
+
+test('the path is the same at any frame rate', () => {
+  const at = (fps) => play(0, 900, { fps }).find((p) => Math.abs(p.time - 0.3) < 1e-9).y;
+  assert.ok(Math.abs(at(120) - at(60)) < 1e-6);
+  assert.ok(Math.abs(at(120) - at(30)) < 1e-6);
+});
+
+test('a long jump pulls less hard, but still lands in good time', () => {
+  assert.equal(glideRate(450, 900), glideRate(900, 900), 'anything up to a screen gets the full pull');
+  assert.ok(glideRate(7200, 900) < glideRate(1800, 900) && glideRate(1800, 900) < glideRate(900, 900));
+  const path = play(0, 7200);
+  assert.ok(reached(path, 7200, 0.99) < 1.1, 'eight screens are all but crossed in about a second');
+  assert.ok(path[path.length - 1].time < 2);
+});
+
+test('a new target mid-flight bends the glide without a jolt', () => {
+  let motion = { y: 0, velocity: 0 };
+  for (let frame = 0; frame < 24; frame++) motion = glideStep(motion, 900, 12, 1 / 120); // 0.2s in, and moving fast
+  assert.ok(motion.velocity > 1000);
+  const onward = glideStep(motion, 1800, 12, 1e-6);
+  assert.ok(Math.abs(onward.velocity - motion.velocity) < 1, 'the speed carries over to a stop further on');
+  const back = glideStep(motion, 0, 12, 1e-6);
+  assert.ok(Math.abs(back.velocity - motion.velocity) < 1, 'and into a turn-around');
+
+  let peak = motion.y;
+  for (let frame = 0; frame < 240; frame++) {
+    motion = glideStep(motion, 0, 12, 1 / 120);
+    peak = Math.max(peak, motion.y);
+  }
+  assert.ok(peak < 900, 'turned around, it slows and comes back before the stop it was heading for');
+  assert.ok(glideAtRest(motion, 0), 'and settles where it started');
+});
+
+test('a repeat sends a glide one stop further; anything else starts from where the page is', () => {
+  const stops = [0, 900, 1800, 2700];
+  assert.equal(glideHeading(stops, 0, null, 1), 900); // at rest
+  assert.equal(glideHeading(stops, 300, 900, 1), 1800); // heading down, asked for down again
+  assert.equal(glideHeading(stops, 300, 900, -1), 0); // heading down, turned around
+  assert.equal(glideHeading(stops, 1500, 900, -1), 0); // heading up, asked for up again
+  assert.equal(glideHeading(stops, 2000, 2700, 1), undefined); // already heading for the end
+  assert.equal(glideHeading(stops, 0, null, -1), undefined);
 });

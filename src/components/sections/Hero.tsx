@@ -6,7 +6,7 @@ import { glideToElement } from '../../hooks/usePageGlide';
 
 const EASING: [number, number, number, number] = [0.16, 1, 0.3, 1];
 const PartnerRail = () => (
-  <section className="home-partners py-14 lg:py-20" aria-labelledby="home-partners-heading">
+  <section data-toc="Partners" className="home-partners py-14 lg:py-20" aria-labelledby="home-partners-heading">
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <span aria-hidden className="block w-14 h-1.5 mb-5 rounded-full bg-[#FEC001]" />
       {/* Stays clear of the dark theme's heading shadow: this scene is white in both themes. */}
@@ -21,7 +21,7 @@ const PartnerRail = () => (
 export const Hero = () => {
   return (
     <>
-    <section id="home" className="editorial-hero relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
+    <section id="home" data-toc="Intro" className="editorial-hero relative min-h-screen flex flex-col items-center justify-center overflow-hidden">
 
       {/* Full-width animated city behind the headline panel. */}
       <MobilityNetwork />

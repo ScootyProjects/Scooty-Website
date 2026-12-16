@@ -272,7 +272,7 @@ export const CommuteTiles = () => {
 
   if (reduce) {
     return (
-      <section ref={ref} aria-labelledby="commute-title" className="relative pb-16 pt-28 sm:py-24" style={{ background: BACKGROUND }}>
+      <section ref={ref} data-toc="Daily commute" aria-labelledby="commute-title" className="relative pb-16 pt-28 sm:py-24" style={{ background: BACKGROUND }}>
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           {heading}
           <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -291,6 +291,7 @@ export const CommuteTiles = () => {
     <section
       ref={ref}
       data-glide-stop
+      data-toc="Daily commute"
       aria-labelledby="commute-title"
       className="relative"
       // Inline, so it wins over the page-glide rule that would centre (and so un-pin) the stage.
