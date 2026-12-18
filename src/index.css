@@ -380,34 +380,42 @@ html:not(.dark) .editorial-shell main section.bg-gray-50 {
 .home-partners { background: #fff; overflow: hidden; }
 .partner-row-icon svg { transition: transform .3s cubic-bezier(.16, 1, .3, 1); }
 .partner-row:hover .partner-row-icon svg { transform: translateY(-3px) rotate(-3deg); }
-/* The little surprise above a hovered logo. Durations stay inside EFFECT_MS in PartnerAccordion.tsx. */
-.partner-fx {
+/* A hovered partner logo hops like a scooter popping a curb: crouch, lift nose first, land with a squash, settle.
+   It turns about its base so the squash stays grounded, and speed lines streak off behind it on the launch.
+   PartnerLogo clears .is-hopping when partner-hop ends, so the whoosh must finish within the same .75s. */
+.partner-mark { transform-origin: 50% 100%; }
+.is-hopping .partner-mark { animation: partner-hop .75s both; }
+.partner-logo-whoosh {
   position: absolute;
-  left: 50%;
-  bottom: calc(100% + 2px);
-  z-index: 1;
-  white-space: nowrap;
-  font-size: 1.125rem;
-  font-weight: 800;
-  line-height: 1;
-  color: #111;
+  right: calc(100% + 2px);
+  top: 50%;
+  width: 20px;
+  height: 12px;
+  margin-top: -6px;
+  overflow: visible;
+  opacity: 0;
+  transform-origin: 100% 50%;
   pointer-events: none;
-  animation: partner-fx-float .85s cubic-bezier(.22, 1, .36, 1) both;
 }
-.partner-fx--kiss { animation: partner-fx-pop .65s cubic-bezier(.34, 1.56, .64, 1) both; }
-@keyframes partner-fx-float {
-  0% { opacity: 0; transform: translate(-50%, 8px) scale(.7); }
-  25% { opacity: 1; }
-  70% { opacity: 1; }
-  100% { opacity: 0; transform: translate(-50%, -26px) scale(1); }
+.is-hopping .partner-logo-whoosh { animation: partner-hop-whoosh .75s ease-out both; }
+@keyframes partner-hop {
+  0% { transform: none; animation-timing-function: cubic-bezier(.3, 0, .5, 1); }
+  14% { transform: scale(1.08, .9); animation-timing-function: cubic-bezier(.2, .7, .4, 1); }
+  40% { transform: translateY(-14px) rotate(-7deg) scale(.95, 1.07); animation-timing-function: ease-out; }
+  56% { transform: translateY(-16px) rotate(2deg); animation-timing-function: cubic-bezier(.5, 0, .9, .5); }
+  74% { transform: scale(1.1, .88); animation-timing-function: cubic-bezier(.2, .7, .4, 1); }
+  87% { transform: translateY(-3px) scale(.97, 1.03); animation-timing-function: ease-in-out; }
+  100% { transform: none; }
 }
-@keyframes partner-fx-pop {
-  0% { opacity: 0; transform: translate(-50%, 4px) scale(.4); }
-  35% { opacity: 1; transform: translate(-50%, 0) scale(1.15); }
-  70% { opacity: 1; transform: translate(-50%, -2px) scale(1); }
-  100% { opacity: 0; transform: translate(-50%, -6px) scale(.95); }
+@keyframes partner-hop-whoosh {
+  0%, 16% { opacity: 0; transform: translateX(8px) scaleX(.2); }
+  30% { opacity: 1; transform: translateX(0) scaleX(1); }
+  58% { opacity: 0; transform: translateX(-10px) scaleX(.5); }
+  100% { opacity: 0; transform: translateX(-10px) scaleX(.5); }
 }
-@media (prefers-reduced-motion: reduce) { .partner-fx { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  .is-hopping .partner-mark, .is-hopping .partner-logo-whoosh { animation: none; }
+}
 /* Partner marquee (Partners page): two rows moving opposite ways, edges faded with a mask (works on any background). */
 .partners-marquee-row {
   --partners-gap: clamp(36px, 5vw, 64px);
