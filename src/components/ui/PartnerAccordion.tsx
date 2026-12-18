@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import type { FocusEvent, PointerEvent, ReactNode } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { Link } from 'react-router-dom';
@@ -111,56 +111,50 @@ const categories: Category[] = [
   },
 ];
 
-const EFFECTS = ['heart', 'kiss'] as const;
-type Effect = (typeof EFFECTS)[number];
-const EFFECT_MS = 950; // outlasts the longest effect in index.css, which has faded out by then
-
-const EFFECT_CONTENT: Record<Effect, string> = { heart: '❤️', kiss: '💋' };
-
-/** One logo. Hovering it, or tabbing to it, plays one random effect above it; the logo itself never moves. */
-const PartnerLogo = ({ partner }: { partner: Partner }) => {
-  const [effect, setEffect] = useState<Effect | null>(null);
+/**
+ * One logo, linked to the partner's page when it has one. Hovering it, or tabbing to it, makes it
+ * hop like a scooter popping a curb, leaving speed lines in its row's accent.
+ */
+const PartnerLogo = ({ partner, accent }: { partner: Partner; accent: string }) => {
+  const [hopping, setHopping] = useState(false);
   const reduceMotion = useReducedMotion();
 
-  // Entering is the only trigger and a running effect blocks the next, so a restless mouse can't pile them up.
-  const play = () => {
-    if (effect || reduceMotion) return;
-    setEffect(EFFECTS[Math.floor(Math.random() * EFFECTS.length)]);
+  // A hop always plays to the end and one in the air ignores new triggers, so a restless mouse can't stack them.
+  const hop = () => {
+    if (!reduceMotion) setHopping(true);
   };
 
-  useEffect(() => {
-    if (!effect) return;
-    const timer = window.setTimeout(() => setEffect(null), EFFECT_MS);
-    return () => window.clearTimeout(timer);
-  }, [effect]);
-
   const mark = (
-    <span className="block h-14 lg:h-16 max-w-full" style={{ width: partner.width, height: partner.height }}>
+    <span
+      className="partner-mark block h-14 lg:h-16 max-w-full"
+      style={{ width: partner.width, height: partner.height }}
+      onAnimationEnd={(event) => {
+        if (event.animationName === 'partner-hop') setHopping(false);
+      }}
+    >
       <SiteImage src={partner.logo} alt={partner.name} className="w-full h-full object-contain" sizes={`${partner.width}px`} draggable={false} />
     </span>
   );
 
-  const triggers = {
-    onPointerEnter: (event: PointerEvent) => {
-      if (event.pointerType === 'mouse') play();
-    },
-    onFocus: (event: FocusEvent<HTMLElement>) => {
-      if (event.target.matches(':focus-visible')) play();
-    },
-  };
-
   return (
-    <div className="relative min-w-0 pointer-events-auto" {...(partner.href ? {} : { onPointerEnter: triggers.onPointerEnter })}>
+    <div
+      className={`partner-logo relative min-w-0 pointer-events-auto${hopping ? ' is-hopping' : ''}`}
+      onPointerEnter={(event: PointerEvent) => {
+        if (event.pointerType === 'mouse') hop();
+      }}
+      onFocus={(event: FocusEvent<HTMLElement>) => {
+        if (event.target.matches(':focus-visible')) hop();
+      }}
+    >
+      {/* Speed lines at the logo's mid-height, which object-contain keeps true whatever the logo's shape. */}
+      <svg aria-hidden className="partner-logo-whoosh" viewBox="0 0 20 12" fill="none" stroke={accent} strokeWidth={2} strokeLinecap="round">
+        <path d="M5 1h14M1 6h18M8 11h11" />
+      </svg>
       {partner.href ? (
-        <Link to={partner.href} aria-label={`${partner.name} partnership`} className="block rounded-lg" draggable={false} {...triggers}>
+        <Link to={partner.href} aria-label={`${partner.name} partnership`} className="block rounded-lg" draggable={false}>
           {mark}
         </Link>
       ) : mark}
-      {effect && (
-        <span aria-hidden className={`partner-fx partner-fx--${effect}`}>
-          {EFFECT_CONTENT[effect]}
-        </span>
-      )}
     </div>
   );
 };
@@ -201,7 +195,7 @@ export const PartnerAccordion = () => {
               </h3>
 
               <div className="row-start-2 lg:col-start-2 lg:row-start-1 relative z-10 flex flex-wrap items-center gap-x-6 gap-y-3 lg:grid lg:grid-cols-5 lg:justify-items-center lg:gap-x-4 min-w-0 pointer-events-none">
-                {partners.map((partner) => <PartnerLogo key={partner.name} partner={partner} />)}
+                {partners.map((partner) => <PartnerLogo key={partner.name} partner={partner} accent={accent} />)}
               </div>
             </div>
 
