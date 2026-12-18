@@ -17,14 +17,16 @@ type SlideOverlayProps = {
 };
 
 /**
- * All of a tab carousel card's copy, set over its photo. A dark fade sits under the text (from the
- * left on wider cards, so the rest of the photo stays clear; from the bottom on phones) and the
- * type is white, so it stays readable on any image. Only the card in focus shows its text.
+ * All of a tab carousel card's copy, set over its photo on a dark frosted panel, so it reads the same
+ * on any image, however bright or busy: white type on a near-black ground, never on the photo itself.
+ * The panel sits bottom left on wider cards, leaving the rest of the photo clear, and across the bottom
+ * on phones. Only the card in focus shows its text.
  */
 export const SlideOverlay = ({ icon: Icon, eyebrow, title, description, details, stats = [], cta, active }: SlideOverlayProps) => (
   <div className={`absolute inset-0 transition-opacity duration-500 ${active ? 'opacity-100' : 'pointer-events-none opacity-0'}`} aria-hidden={!active}>
-    <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent" />
-    <div className="absolute bottom-4 left-4 right-4 flex flex-col gap-3 sm:bottom-6 sm:left-6 sm:right-auto sm:w-[min(26rem,52%)] md:gap-4 [text-shadow:0_1px_2px_rgba(0,0,0,0.9),0_4px_16px_rgba(0,0,0,0.75)]">
+    {/* A light fade behind the panel, so it sits in the photo rather than on top of it. */}
+    <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-black/10 to-transparent sm:bg-gradient-to-r sm:from-black/40 sm:via-black/10 sm:via-45% sm:to-transparent sm:to-70%" />
+    <div className="absolute bottom-3 left-3 right-3 flex flex-col gap-3 rounded-[22px] border border-white/15 bg-[#0d0f0c]/80 p-4 backdrop-blur-md sm:bottom-5 sm:left-5 sm:right-auto sm:w-[min(27rem,56%)] sm:p-5 md:gap-4">
       <div>
         <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 bg-[#FEC001] text-black text-[10px] font-bold rounded-full mb-2.5 tracking-widest uppercase [text-shadow:none]">
           <Icon className="w-3 h-3" aria-hidden />

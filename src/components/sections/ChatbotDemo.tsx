@@ -118,7 +118,7 @@ export const ChatbotDemo = () => {
         transition={{ duration: 0.8, delay: 0.6 }}
         className="absolute bottom-6 right-4 sm:bottom-8 sm:right-8 text-[11px] sm:text-xs font-medium text-[#5b5b57]"
       >
-        Illustrative animation
+        Brampton rides in 2026
       </motion.p>
     </section>
   );

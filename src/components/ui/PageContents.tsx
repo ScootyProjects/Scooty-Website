@@ -1,19 +1,24 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { CSSProperties, MouseEvent, PointerEvent } from 'react';
+import { Flag } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 import { glideToY } from '../../hooks/usePageGlide';
 import { contentsPlace } from './contentsPlace';
+import { trailPath, trailPoint, trailStops } from './contentsTrail';
+import { ScooterRider } from './ScooterRider';
 
 /**
- * The page's contents as a slim rail on the right edge: a tick for each part, a marker that rides the
- * rail in step with the scroll, and the name of the part in view beside it while the page moves.
- * Pointing at the rail, tapping it or tabbing into it opens the full list, and an entry glides the
- * page to its part. It is there at every width: slimmer on a small screen, where a tap opens it.
+ * The page's contents as a little board game on the right edge: a winding track of tiles with a
+ * numbered space for each part of the page, and a rider on a scooter who travels the track in step
+ * with the scroll, from one space to the next, leaving the tiles behind them yellow. The part in view
+ * is named beside the rider while the page moves. Pointing at the board, tapping it or tabbing into
+ * it opens the full list, and an entry glides the page to its part. It is there at every width:
+ * slimmer on a small screen, where a tap opens it.
  *
  * Entries are found, not listed, so a new section shows up without being registered anywhere: every
  * part the page glide stops at (a <section> or [data-glide-stop]), plus anything marked data-toc, such
  * as an article's headings. An entry is named by its data-toc, or failing that by its first heading.
- * The look is in index.css (.page-toc).
+ * The look is in index.css (.page-toc); the track's geometry is in contentsTrail.ts.
  */
 
 const ENTRIES = 'main section, main [data-glide-stop], main [data-toc]';
@@ -21,6 +26,28 @@ const NESTED = 'section, [data-glide-stop], [data-toc]';
 const MIN_ENTRIES = 3; // fewer isn't worth a list
 const MIN_PART_SHARE = 0.25; // as in pageGlide.ts: a strip thinner than this share of the view is a band, not a part
 const NAME_LINGERS_MS = 1400; // how long the part's name stays up once the page stops moving
+const RIDING_LINGERS_MS = 220; // and how long the rider still looks in motion
+
+/** The board, in px: its width, the two lanes the spaces alternate between, and the tallest a row gets. */
+const BOARD = {
+  wide: { name: 'wide', width: 58, lanes: [17, 41], rowMax: 46, pad: 12 },
+  // Narrower where the page's content reaches the edge of the window, so less of it sits under the board.
+  mid: { name: 'mid', width: 46, lanes: [14, 32], rowMax: 42, pad: 10 },
+  slim: { name: 'slim', width: 28, lanes: [9, 19], rowMax: 24, pad: 8 },
+} as const;
+const WIDE_FROM = 1440; // the page keeps a gutter this board fits in
+const SLIM_BELOW = 1024; // no room to spare under this width
+const TOUCH_ROW = 38; // room for a fingertip once the list is open
+const MIN_ROW = 16;
+const NUMBERED_ROW = 30; // a space shows its number only in a row at least this tall
+const BOARD_MARGIN = 150; // window height kept clear of the board, so the rows shrink to fit a short window
+const TURN_PX = 0.25; // sideways travel in a frame that counts as the rider changing direction
+
+const readWindow = () => ({
+  board: window.innerWidth < SLIM_BELOW ? BOARD.slim : window.innerWidth < WIDE_FROM ? BOARD.mid : BOARD.wide,
+  coarse: window.matchMedia('(pointer: coarse)').matches,
+  height: window.innerHeight,
+});
 
 type Entry = {
   el: HTMLElement;
@@ -49,8 +76,11 @@ export const PageContents = () => {
   const { pathname } = useLocation();
   const [entries, setEntries] = useState<Entry[]>([]);
   const [active, setActive] = useState(0);
+  const [reached, setReached] = useState(0);
   const [open, setOpen] = useState(false);
+  const [view, setView] = useState(readWindow);
   const rail = useRef<HTMLElement>(null);
+  const travelled = useRef<SVGPathElement>(null);
   // What the handlers go by: a tap's click follows its pointerdown too closely to wait for a render.
   const isOpen = useRef(false);
   const pointer = useRef('mouse');
@@ -86,13 +116,30 @@ export const PageContents = () => {
     };
   }, [pathname]);
 
-  // Where the reader is. The marker moves every frame, so it is set straight on the element; only a
-  // change of part re-renders.
+  // The board is sized to the window: slimmer on a small screen, shorter rows in a short one.
+  useEffect(() => {
+    const onResize = () => setView((before) => {
+      const now = readWindow();
+      return now.board === before.board && now.coarse === before.coarse && now.height === before.height ? before : now;
+    });
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
+
+  const { board } = view;
+  const rowMax = open && view.coarse ? TOUCH_ROW : board.rowMax;
+  const row = Math.max(MIN_ROW, Math.min(rowMax, Math.floor((view.height - BOARD_MARGIN) / Math.max(entries.length, 1))));
+  const stops = useMemo(() => trailStops(entries.length, row, board.lanes[0], board.lanes[1]), [entries.length, row, board]);
+
+  // Where the reader is. The rider moves every frame, so they are placed straight on the elements; only
+  // a change of part, or a space reached or left, re-renders.
   useEffect(() => {
     const nav = rail.current;
     if (!nav) return;
     let frame = 0;
     let rest = 0;
+    let pulledUp = 0;
+    let lastX: number | null = null;
     const place = () => {
       frame = 0;
       const { active, position } = contentsPlace(
@@ -101,8 +148,15 @@ export const PageContents = () => {
         window.innerHeight,
         document.documentElement.scrollHeight - window.innerHeight,
       );
-      nav.style.setProperty('--toc-at', position.toFixed(3));
+      const at = trailPoint(stops, position);
+      nav.style.setProperty('--toc-x', at.x.toFixed(2));
+      nav.style.setProperty('--toc-y', at.y.toFixed(2));
+      travelled.current?.setAttribute('d', trailPath(stops, position));
+      // The rider faces the way they are travelling, whichever way the page is scrolled.
+      if (lastX !== null && Math.abs(at.x - lastX) > TURN_PX) nav.setAttribute('data-facing', at.x > lastX ? 'right' : 'left');
+      lastX = at.x;
       setActive(active);
+      setReached(Math.floor(position + 0.02));
     };
     const placeSoon = () => {
       if (!frame) frame = requestAnimationFrame(place);
@@ -110,8 +164,11 @@ export const PageContents = () => {
     const onScroll = () => {
       placeSoon();
       nav.setAttribute('data-moving', '');
+      nav.setAttribute('data-riding', '');
       window.clearTimeout(rest);
+      window.clearTimeout(pulledUp);
       rest = window.setTimeout(() => nav.removeAttribute('data-moving'), NAME_LINGERS_MS);
+      pulledUp = window.setTimeout(() => nav.removeAttribute('data-riding'), RIDING_LINGERS_MS);
     };
     place();
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -121,8 +178,9 @@ export const PageContents = () => {
       window.removeEventListener('resize', placeSoon);
       cancelAnimationFrame(frame);
       window.clearTimeout(rest);
+      window.clearTimeout(pulledUp);
     };
-  }, [entries]);
+  }, [entries, stops]);
 
   // Opened by a tap, the list has no pointer leaving it to close it: a touch anywhere else does.
   useEffect(() => {
@@ -159,32 +217,55 @@ export const PageContents = () => {
     if (pointer.current !== 'mouse') show(false);
   };
 
+  const last = entries.length - 1;
+
   return (
     <nav
       ref={rail}
       className="page-toc"
       aria-label="On this page"
       data-open={open ? '' : undefined}
-      // The rows shrink to fit a short window, which takes knowing how many there are.
-      style={{ '--toc-n': entries.length } as CSSProperties}
+      data-board={board.name}
+      style={{ '--toc-row': `${row}px`, '--toc-board': `${board.width}px`, '--toc-pad': `${board.pad}px` } as CSSProperties}
       onPointerEnter={onPointer}
       onPointerLeave={onPointer}
       onPointerDown={onPointer}
       onClick={onClick}
     >
       <div className="page-toc-rail">
+        {/* The track: every tile, and over it the tiles already ridden. */}
+        <svg className="page-toc-track" width={board.width} height={row * entries.length} aria-hidden>
+          <path className="page-toc-tiles" d={trailPath(stops)} />
+          <path ref={travelled} className="page-toc-tiles page-toc-ridden" d={trailPath(stops, 0)} />
+        </svg>
         <ol>
           {entries.map((entry, i) => (
             <li key={i}>
-              <button type="button" className="page-toc-entry" data-entry={i} aria-current={i === current ? 'location' : undefined}>
+              <button
+                type="button"
+                className="page-toc-entry"
+                data-entry={i}
+                data-reached={i <= reached ? '' : undefined}
+                aria-current={i === current ? 'location' : undefined}
+              >
                 {/* Two wrappers: the outer one opens from nothing to the name's width, the inner one holds the padding. */}
                 <span className="page-toc-name"><span><span>{entry.label}</span></span></span>
-                <span className="page-toc-tick" aria-hidden />
+                <span className="page-toc-spot" aria-hidden>
+                  <span className="page-toc-space" style={{ left: stops[i]?.x }}>
+                    {board !== BOARD.slim && row >= NUMBERED_ROW && (i === last ? <Flag strokeWidth={2.6} /> : i + 1)}
+                  </span>
+                </span>
               </button>
             </li>
           ))}
         </ol>
-        <div className="page-toc-marker" aria-hidden>
+        <div className="page-toc-ride" aria-hidden>
+          <div className="page-toc-rider">
+            {/* Keyed, so the rider hops as they pull up at each new space. */}
+            <span key={current} className="page-toc-hop">
+              <ScooterRider />
+            </span>
+          </div>
           {/* Keyed, so a new name fades in rather than swapping under the reader's eye. */}
           <span key={current} className="page-toc-now">{entries[current].label}</span>
         </div>
